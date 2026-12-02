@@ -121,3 +121,28 @@ What the second check changed:
   were looked up and corrected.
 
 If you find anything else, please [report it](https://github.com/ShazMoghaddam/hunchy/issues/new?template=question-check.yml).
+
+## World records and top 10s (v1.4.0)
+
+The 158 questions in `questions/curated/topten5.py` come from
+[World in Charts](https://github.com/ShazMoghaddam/world-in-charts), which had already researched and sourced every
+entry. That was the first check. For the second, the facts most likely to have changed or to be wrong were checked
+again against the original sources:
+
+| Checked | Source | Result |
+|---|---|---|
+| The ten tallest buildings, and how many are in China | [Wikipedia: List of tallest buildings](https://en.wikipedia.org/wiki/List_of_tallest_buildings) | Heights and order confirmed. **Five** of the ten are in mainland China, not four as World in Charts says. The question uses five |
+| The ten longest caves | [Wikipedia: List of longest caves](https://en.wikipedia.org/wiki/List_of_longest_caves) | Confirmed. Mammoth Cave 685.6 km, then Ox Bel Ha, Shuanghedong and Sac Actun |
+| The deepest lakes | [Wikipedia: List of lakes by depth](https://en.wikipedia.org/wiki/List_of_lakes_by_depth) | Baikal, Tanganyika, Issyk-Kul, Great Slave and Crater Lake confirmed. The list now puts Lake Viedma (about 900 m) above O'Higgins/San Martín, so no question asks which is deepest in the Americas |
+| The tallest trees by species | [Wikipedia: List of tallest trees](https://en.wikipedia.org/wiki/List_of_tallest_trees) | Confirmed, including the 102.3 m South Tibetan cypress found in 2023 and Centurion's bushfire damage |
+| The largest islands | [Britannica](https://www.britannica.com/list/the-largest-islands-in-the-world) | Order confirmed, with Great Britain ninth and Honshu seventh. Some areas differ slightly from World in Charts, so questions only use comparisons that hold either way |
+| Temperature records | [World Meteorological Organization](https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf) | Confirmed. The WMO gives Asia's record low (−67.8 °C) to Verkhoyansk alone, so the question names Verkhoyansk and leaves Oymyakon out of the options |
+| The most visited museums in 2025 | [The Art Newspaper](https://www.ccb.pt/wp-content/uploads/2026/04/TOP150ArtNewspaper1.pdf) | Top ten confirmed. Shanghai Museum's two buildings together would be second, so no question asks which museum was second |
+| Llullaillaco's 1877 eruption and the Inca mummies | [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/parque-nacional-llullaillaco-72520/) | Confirmed: three mummies, found in 1999 |
+| Jonathan the tortoise is still alive | [Guinness World Records](https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal) | Confirmed as of October 2026. Carries an as-of date |
+| Coral reef area by country | [World Population Review](https://worldpopulationreview.com/country-rankings/countries-with-coral-reefs), from the UN World Atlas of Coral Reefs | Confirmed: Indonesia first, France fourth |
+
+Disputed rankings were handled with care. The oldest cities are left out altogether, as every date is contested. The
+oldest tree is only asked about as "scientists still argue". Tugela Falls is "usually ranked" second, and the
+Yarlung Tsangpo "usually named" the deepest canyon.
+
