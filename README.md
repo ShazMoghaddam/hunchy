@@ -52,19 +52,19 @@ the punchline, and any joke can be shared. They come out at random and don't rep
 Most of them are for everyone: puns, groan-worthy wordplay and gentle digs. Switch on **Grown-up jokes** in
 Settings to add 125 cheekier ones: teasing, a little flirty or a little dark, but never crude. They're off unless someone turns them on.
 
-## 2,200+ questions in 18 subjects
+## 2,300+ questions in 18 subjects
 
 | Subject | Questions | | Subject | Questions |
 |---|---:|---|---|---:|
-| Music | 270 | | History | 93 |
+| Music | 270 | | Inventions & Brands | 100 |
+| Geography | 231 | | History | 93 |
 | Sport | 220 | | Food & Drink | 91 |
-| Film & TV | 218 | | Nature & Animals | 85 |
-| Art & Culture | 187 | | Cartoons & Animation | 79 |
-| Geography | 162 | | Words & Language | 77 |
-| Cities & Landmarks | 131 | | Maths | 75 |
-| Science | 111 | | Cars & Motorbikes | 75 |
-| Leaders & Famous People | 108 | | Space | 70 |
-| Inventions & Brands | 100 | | Fashion | 55 |
+| Film & TV | 218 | | Space | 79 |
+| Art & Culture | 196 | | Cartoons & Animation | 79 |
+| Cities & Landmarks | 183 | | Words & Language | 77 |
+| Science | 111 | | Maths | 75 |
+| Leaders & Famous People | 108 | | Cars & Motorbikes | 75 |
+| Nature & Animals | 104 | | Fashion | 55 |
 
 Sport covers football, the World Cup, the Euros and the Champions League, tennis, the Olympics, the Tour de France,
 Formula One and the big events from the Masters to the Boat Race. Music runs from Mozart and Motown to Queen, ABBA,
@@ -72,7 +72,9 @@ Oasis and Bad Bunny, with plenty of "who sang it?" and "which of these is a Mado
 the big stars and directors, from Casablanca and Top Gun to Barbie and Frankenstein, and Art & Culture visits the great
 museums, from the V&A and the Science Museum to the Louvre, MoMA and the Prado. Geography asks capitals both ways round ("Canberra is the capital of which country?") and
 follows the Nile, the Amazon, the Equator and both poles, and Cities & Landmarks takes in mountains, rivers and
-wonders from Everest and Damavand to the Great Wall, Niagara Falls and the Golden Gate Bridge. Science now includes
+wonders from Everest and Damavand to the Great Wall, Niagara Falls and the Golden Gate Bridge, plus the world's
+record-breakers: the deepest canyons and lakes, the longest caves and bridges, the tallest waterfalls and skyscrapers,
+and the hottest and coldest places ever measured. Science now includes
 chemistry and how the body works, with health facts checked against the NHS. Leaders appear as history, never
 as party politics, and there are no questions about religion. Words & Language covers where words come from,
 languages of the world, alphabets and wordplay.
@@ -101,6 +103,11 @@ A quiz is only fun if the answers are right, so every question carries its sourc
   checked too, so a decoy actor is never secretly in the film. The newest films and songs were also checked
   against news reports.
 - **Songs** are asked about by title, artist and year. The game never quotes lyrics.
+- **World records and top 10s.** Over 150 questions on the world's highest, deepest, longest, oldest and most visited
+  are sourced from [World in Charts](https://github.com/ShazMoghaddam/world-in-charts), researched top 10 lists created
+  and built by Shaz Moghaddam. Each one was then checked again against the source it links to. Where World in Charts
+  marks a ranking as disputed, like the oldest cities or the oldest tree, it's only asked about in ways every source
+  agrees on.
 
 [questions/CHECKS.md](questions/CHECKS.md) lists the second round of checks and what they changed.
 
