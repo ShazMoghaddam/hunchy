@@ -20,7 +20,7 @@
   "cartoons": "Cartoons & Animation",
   "words": "Words & Language"
  },
- "count": 2207,
+ "count": 2365,
  "questions": [
   {
    "id": "geo-capital-01",
@@ -43628,6 +43628,3056 @@
    "source": {
     "name": "Wikipedia: International Space Station",
     "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+   }
+  },
+  {
+   "id": "landmarks5-001",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which is the third-highest mountain in the world?",
+   "options": [
+    "Kangchenjunga",
+    "Lhotse",
+    "Makalu",
+    "Annapurna"
+   ],
+   "answer": 0,
+   "fact": "Kangchenjunga, on the border of Nepal and India, is 8,586 metres tall. Only Everest and K2 are higher.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of highest mountains on Earth",
+    "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
+   }
+  },
+  {
+   "id": "landmarks5-002",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Are all ten of the world's highest mountains in Asia?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "All ten are in the Himalaya and the Karakoram. In fact every mountain over 7,000 metres is in Asia.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: List of highest mountains on Earth",
+    "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
+   }
+  },
+  {
+   "id": "landmarks5-003",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "K2, the second-highest mountain on Earth, is in which mountain range?",
+   "options": [
+    "The Karakoram",
+    "The Himalaya",
+    "The Hindu Kush",
+    "The Alps"
+   ],
+   "answer": 0,
+   "fact": "The Karakoram has four of the fourteen 8,000-metre peaks. All the others, Everest included, are in the Himalaya.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: K2",
+    "url": "https://en.wikipedia.org/wiki/K2"
+   }
+  },
+  {
+   "id": "landmarks5-004",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Lhotse is the fourth-highest mountain in the world. Does it rise more or less than 1,000 metres above the pass that joins it to Everest?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 1,
+   "fact": "Only about 610 metres. Lhotse is so closely joined to Everest by the South Col that it's barely a separate mountain.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Lhotse",
+    "url": "https://en.wikipedia.org/wiki/Lhotse"
+   }
+  },
+  {
+   "id": "landmarks5-005",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "How many of the world's ten highest mountains are in Nepal, or on its border?",
+   "options": [
+    "8",
+    "3",
+    "5",
+    "10"
+   ],
+   "answer": 0,
+   "fact": "Only two of the ten are elsewhere. Several of Nepal's giants sit right on its borders, shared with its neighbours.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of highest mountains on Earth",
+    "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
+   }
+  },
+  {
+   "id": "landmarks5-006",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "In 2020, did China and Nepal announce that Mount Everest is slightly taller than the old figure of 8,848 metres?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Teams from both countries measured it at 8,848.86 metres, 86 cm more than before. That's the height of the snow on top.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Mount Everest",
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+   }
+  },
+  {
+   "id": "landmarks5-007",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Nanga Parbat, one of the ten highest mountains on Earth, is in which country?",
+   "options": [
+    "Pakistan",
+    "India",
+    "Nepal",
+    "Bhutan"
+   ],
+   "answer": 0,
+   "fact": "It stands almost alone at the western end of the Himalaya, rising 8,126 metres.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Nanga Parbat",
+    "url": "https://en.wikipedia.org/wiki/Nanga_Parbat"
+   }
+  },
+  {
+   "id": "landmarks5-008",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Annapurna, one of the world's ten highest mountains, is in which country?",
+   "options": [
+    "Nepal",
+    "Bhutan",
+    "India",
+    "Pakistan"
+   ],
+   "answer": 0,
+   "fact": "At 8,091 metres it's the tenth highest. In 1950 it became the first 8,000-metre peak ever climbed.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Annapurna",
+    "url": "https://en.wikipedia.org/wiki/Annapurna"
+   }
+  },
+  {
+   "id": "landmarks5-009",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is Makalu one of the five highest mountains in the world?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's fifth, at 8,485 metres, and stands just 19 km from Everest.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Makalu",
+    "url": "https://en.wikipedia.org/wiki/Makalu"
+   }
+  },
+  {
+   "id": "landmarks5-010",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which is the highest active volcano on Earth?",
+   "options": [
+    "Ojos del Salado",
+    "Kilimanjaro",
+    "Mount Fuji",
+    "Mount Etna"
+   ],
+   "answer": 0,
+   "fact": "Ojos del Salado, in the Atacama Desert, is about 6,880 metres tall. It last erupted around 750 CE, but still gives off gas.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Ojos del Salado",
+    "url": "https://en.wikipedia.org/wiki/Ojos_del_Salado"
+   }
+  },
+  {
+   "id": "landmarks5-011",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Ojos del Salado, the highest active volcano on Earth, sits on the border of Chile and which country?",
+   "options": [
+    "Argentina",
+    "Peru",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "answer": 0,
+   "fact": "It's in the Andes, at the edge of the Atacama, one of the driest places on Earth.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Ojos del Salado",
+    "url": "https://en.wikipedia.org/wiki/Ojos_del_Salado"
+   }
+  },
+  {
+   "id": "landmarks5-012",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is the top of Chimborazo, a volcano in Ecuador, the farthest point on Earth from the planet's centre?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Earth bulges at the Equator, and Chimborazo sits almost on it. So its summit is about 2 km farther from Earth's centre than Everest's.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Chimborazo",
+    "url": "https://en.wikipedia.org/wiki/Chimborazo"
+   }
+  },
+  {
+   "id": "landmarks5-013",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "On which Andean volcano were three Inca mummies found in 1999, perfectly preserved by the cold?",
+   "options": [
+    "Llullaillaco",
+    "Cotopaxi",
+    "Chimborazo",
+    "Aconcagua"
+   ],
+   "answer": 0,
+   "fact": "At 6,739 metres, Llullaillaco is also the highest volcano anyone has seen erupt, in 1877.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "NASA Earth Observatory: Parque Nacional Llullaillaco",
+    "url": "https://science.nasa.gov/earth/earth-observatory/parque-nacional-llullaillaco-72520/"
+   }
+  },
+  {
+   "id": "landmarks5-014",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Are all ten of the world's highest active volcanoes in the Andes?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "All ten are in the Andes of South America, most of them in or near the Atacama Desert.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of volcanoes by elevation",
+    "url": "https://en.wikipedia.org/wiki/List_of_volcanoes_by_elevation"
+   }
+  },
+  {
+   "id": "landmarks5-015",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Kilimanjaro is about 5,895 metres tall. Is Ojos del Salado, the highest active volcano, higher or lower?",
+   "options": [
+    "Higher",
+    "Lower"
+   ],
+   "answer": 0,
+   "fact": "Higher, by nearly a kilometre: it's about 6,880 metres. Kilimanjaro is the highest mountain in Africa, but the Andes are taller.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Ojos del Salado",
+    "url": "https://en.wikipedia.org/wiki/Ojos_del_Salado"
+   }
+  },
+  {
+   "id": "landmarks5-016",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Angel Falls drops 979 metres in all. Is its longest single drop more or less than 800 metres?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: it plunges 807 metres in one go, the longest uninterrupted drop of any waterfall.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Angel Falls",
+    "url": "https://en.wikipedia.org/wiki/Angel_Falls"
+   }
+  },
+  {
+   "id": "landmarks5-017",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which is the tallest waterfall in Europe?",
+   "options": [
+    "Vinnufossen",
+    "Krimml Falls",
+    "Gavarnie Falls",
+    "Rhine Falls"
+   ],
+   "answer": 0,
+   "fact": "It tumbles about 860 metres down a mountainside in Norway. The famous Rhine Falls in Switzerland is only 23 metres high.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Vinnufossen",
+    "url": "https://en.wikipedia.org/wiki/Vinnufossen"
+   }
+  },
+  {
+   "id": "landmarks5-018",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Tugela Falls, usually ranked the world's second-tallest waterfall, is in which country?",
+   "options": [
+    "South Africa",
+    "Kenya",
+    "Zimbabwe",
+    "Tanzania"
+   ],
+   "answer": 0,
+   "fact": "It falls about 948 metres in five steps in the Drakensberg mountains. One survey says it may even beat Angel Falls, but that isn't widely accepted.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Tugela Falls",
+    "url": "https://en.wikipedia.org/wiki/Tugela_Falls"
+   }
+  },
+  {
+   "id": "landmarks5-019",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Two of the world's ten tallest waterfalls pour down sea cliffs on the Hawaiian island of Molokai.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "fact": "Olo'upena Falls and Pu'uka'oku Falls drop about 900 and 840 metres. You can only see them from the sea or the air.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of waterfalls by height",
+    "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_by_height"
+   }
+  },
+  {
+   "id": "landmarks5-020",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Browne Falls in New Zealand is 836 metres tall. Is that taller or shorter than the Burj Khalifa?",
+   "options": [
+    "Taller",
+    "Shorter"
+   ],
+   "answer": 0,
+   "fact": "Taller, by just 8 metres. It's the tenth-tallest waterfall in the world.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Browne Falls",
+    "url": "https://en.wikipedia.org/wiki/Browne_Falls"
+   }
+  },
+  {
+   "id": "landmarks5-021",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Angel Falls pours off the edge of what?",
+   "options": [
+    "A flat-topped mountain called a tepui",
+    "A glacier",
+    "The rim of a volcano",
+    "A sea cliff"
+   ],
+   "answer": 0,
+   "fact": "It falls from Auyán-tepui in Venezuela. Tepuis are huge table mountains with sheer sides.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Angel Falls",
+    "url": "https://en.wikipedia.org/wiki/Angel_Falls"
+   }
+  },
+  {
+   "id": "landmarks5-022",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is the Grand Canyon the deepest canyon in the world?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "fact": "It's about 1.8 km deep. The Yarlung Tsangpo canyon in Tibet goes down about 6,000 metres, more than three times as deep.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Yarlung Tsangpo Grand Canyon",
+    "url": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-023",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which canyon is usually named the deepest in the world?",
+   "options": [
+    "The Yarlung Tsangpo Grand Canyon",
+    "The Grand Canyon",
+    "Colca Canyon",
+    "Copper Canyon"
+   ],
+   "answer": 0,
+   "fact": "It curls around the mountain Namcha Barwa in Tibet. Measuring canyons is tricky, but it tops most lists.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Yarlung Tsangpo Grand Canyon",
+    "url": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-024",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Peru's Colca Canyon, almost twice as deep as the Grand Canyon, is famous for which giant birds?",
+   "options": [
+    "Andean condors",
+    "Bald eagles",
+    "Albatrosses",
+    "Pelicans"
+   ],
+   "answer": 0,
+   "fact": "Visitors gather at a lookout called Cruz del Cóndor to watch them glide on warm air rising from the canyon.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Colca Canyon",
+    "url": "https://en.wikipedia.org/wiki/Colca_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-025",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which country has Europe's deepest canyon, cut by the Tara River?",
+   "options": [
+    "Montenegro",
+    "Norway",
+    "Switzerland",
+    "Greece"
+   ],
+   "answer": 0,
+   "fact": "The Tara River Canyon is about 1,300 metres deep, in Durmitor National Park.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Tara River Canyon",
+    "url": "https://en.wikipedia.org/wiki/Tara_River_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-026",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Tiger Leaping Gorge, one of the world's deepest canyons, is in which country?",
+   "options": [
+    "China",
+    "Nepal",
+    "India",
+    "Vietnam"
+   ],
+   "answer": 0,
+   "fact": "It's on the Jinsha River in Yunnan. Legend says a tiger escaped a hunter by leaping across it at its narrowest point.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Tiger Leaping Gorge",
+    "url": "https://en.wikipedia.org/wiki/Tiger_Leaping_Gorge"
+   }
+  },
+  {
+   "id": "landmarks5-027",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which is the longest known cave in the world?",
+   "options": [
+    "Mammoth Cave",
+    "Son Doong",
+    "Carlsbad Caverns",
+    "Jewel Cave"
+   ],
+   "answer": 0,
+   "fact": "Its mapped passages add up to about 686 km, and cavers keep finding more. Son Doong in Vietnam is the biggest single cave passage, not the longest.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of longest caves",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_caves"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-028",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Do the mapped passages of Mammoth Cave add up to more or less than 600 km?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: about 686 km, over 140 km more than any other known cave.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of longest caves",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_caves"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-029",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "In which US state is Mammoth Cave?",
+   "options": [
+    "Kentucky",
+    "Tennessee",
+    "New Mexico",
+    "Arizona"
+   ],
+   "answer": 0,
+   "fact": "It's a national park and a UNESCO World Heritage Site. People have been exploring it for thousands of years.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Mammoth Cave National Park",
+    "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park"
+   }
+  },
+  {
+   "id": "landmarks5-030",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is the longest known underwater cave in Mexico?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Ox Bel Ha, on the Yucatán Peninsula, has over 540 km of flooded passages. They were dry during the last Ice Age, when sea levels were lower.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Sistema Ox Bel Ha",
+    "url": "https://en.wikipedia.org/wiki/Sistema_Ox_Bel_Ha"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-031",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Optymistychna, one of the longest caves on Earth, is unusual because it formed in which rock?",
+   "options": [
+    "Gypsum",
+    "Limestone",
+    "Granite",
+    "Lava"
+   ],
+   "answer": 0,
+   "fact": "Most big caves are carved out of limestone. This one, in western Ukraine, is the longest gypsum cave known.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Optymistychna Cave",
+    "url": "https://en.wikipedia.org/wiki/Optymistychna_Cave"
+   }
+  },
+  {
+   "id": "landmarks5-032",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Are two of the world's ten longest caves in the US state of South Dakota?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Jewel Cave and Wind Cave, both in the Black Hills. Jewel Cave alone has over 350 km of passages.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of longest caves",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_caves"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-033",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "In which country is the longest bridge in the world?",
+   "options": [
+    "China",
+    "Japan",
+    "The United States",
+    "Thailand"
+   ],
+   "answer": 0,
+   "fact": "The Danyang to Kunshan Grand Bridge, on the Beijing to Shanghai high-speed railway, is about 165 km long. China has five of the ten longest.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of longest bridges",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_bridges"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-034",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "The world's longest bridge carries a railway in China. Is it more or less than 100 km long?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: about 165 km. It's mostly a long viaduct over rice paddies, rivers and lakes.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Danyang–Kunshan Grand Bridge",
+    "url": "https://en.wikipedia.org/wiki/Danyang–Kunshan_Grand_Bridge"
+   }
+  },
+  {
+   "id": "landmarks5-035",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "What does the longest bridge in the world carry?",
+   "options": [
+    "A high-speed railway",
+    "A motorway",
+    "A water pipeline",
+    "A canal"
+   ],
+   "answer": 0,
+   "fact": "Seven of the ten longest bridges are railway viaducts. Building on stilts saves land and keeps the track level.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Danyang–Kunshan Grand Bridge",
+    "url": "https://en.wikipedia.org/wiki/Danyang–Kunshan_Grand_Bridge"
+   }
+  },
+  {
+   "id": "landmarks5-036",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Which American bridge is the longest to run without a break over water?",
+   "options": [
+    "The Lake Pontchartrain Causeway",
+    "The Golden Gate Bridge",
+    "The Brooklyn Bridge",
+    "The Mackinac Bridge"
+   ],
+   "answer": 0,
+   "fact": "It crosses a lake in Louisiana for about 38 km. In the middle you can't see land in either direction.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Lake Pontchartrain Causeway",
+    "url": "https://en.wikipedia.org/wiki/Lake_Pontchartrain_Causeway"
+   }
+  },
+  {
+   "id": "landmarks5-037",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "The world's longest road bridge, the Bang Na Expressway, is in which city?",
+   "options": [
+    "Bangkok",
+    "Shanghai",
+    "Manila",
+    "Kuala Lumpur"
+   ],
+   "answer": 0,
+   "fact": "It's an elevated six-lane road about 54 km long.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Bang Na Expressway",
+    "url": "https://en.wikipedia.org/wiki/Bang_Na_Expressway"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-038",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "In which city is Merdeka 118, the world's second-tallest building?",
+   "options": [
+    "Kuala Lumpur",
+    "Singapore",
+    "Jakarta",
+    "Shanghai"
+   ],
+   "answer": 0,
+   "fact": "It's 678.9 metres tall, to the tip of its spire. Kuala Lumpur also has the Petronas Towers.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest buildings",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-039",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "One World Trade Center in New York is 1,776 feet tall. Was that number chosen for a famous year?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "1776 is the year of American independence. In metres it's 541.3, seventh tallest in the world.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: One World Trade Center",
+    "url": "https://en.wikipedia.org/wiki/One_World_Trade_Center"
+   }
+  },
+  {
+   "id": "landmarks5-040",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Roughly how tall is the Shanghai Tower, the world's third-tallest building?",
+   "options": [
+    "632 metres",
+    "432 metres",
+    "532 metres",
+    "732 metres"
+   ],
+   "answer": 0,
+   "fact": "It twists as it rises, which cuts the force of the wind on it by about a quarter.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Shanghai Tower",
+    "url": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-041",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "How many of the world's ten tallest buildings are in China?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "7"
+   ],
+   "answer": 0,
+   "fact": "Five, more than any other country. The other five are in the UAE, Malaysia, Saudi Arabia, South Korea and the United States.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of tallest buildings",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-042",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "In which city is Lotte World Tower, one of the ten tallest buildings in the world?",
+   "options": [
+    "Seoul",
+    "Busan",
+    "Tokyo",
+    "Taipei"
+   ],
+   "answer": 0,
+   "fact": "It's 554.5 metres tall, with a glass-floored viewing deck near the top.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lotte World Tower",
+    "url": "https://en.wikipedia.org/wiki/Lotte_World_Tower"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-043",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "In which Chinese city is the Ping An Finance Center, one of the world's five tallest buildings?",
+   "options": [
+    "Shenzhen",
+    "Hong Kong",
+    "Beijing",
+    "Shanghai"
+   ],
+   "answer": 0,
+   "fact": "It's 599.1 metres tall. Shenzhen was a small town until 1980, when it became China's first special economic zone.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Ping An Finance Center",
+    "url": "https://en.wikipedia.org/wiki/Ping_An_Finance_Center"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-044",
+   "category": "landmarks",
+   "type": "higher-lower",
+   "prompt": "Which is taller: the Shanghai Tower or One World Trade Center?",
+   "options": [
+    "The Shanghai Tower",
+    "One World Trade Center"
+   ],
+   "answer": 0,
+   "fact": "The Shanghai Tower, by about 90 metres. It's third in the world; One World Trade Center is seventh.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest buildings",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+   }
+  },
+  {
+   "id": "landmarks5-045",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Cho Oyu, one of the ten highest mountains, sits on the border of Nepal and which country?",
+   "options": [
+    "China",
+    "India",
+    "Bhutan",
+    "Pakistan"
+   ],
+   "answer": 0,
+   "fact": "It's 8,188 metres tall, close to Everest, and is often called the easiest 8,000-metre peak to climb.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Cho Oyu",
+    "url": "https://en.wikipedia.org/wiki/Cho_Oyu"
+   }
+  },
+  {
+   "id": "landmarks5-046",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is Hells Canyon, on the border of Idaho and Oregon, deeper than the Grand Canyon?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's about 2,400 metres deep against about 1,800, and is often called the deepest river gorge in North America.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Hells Canyon",
+    "url": "https://en.wikipedia.org/wiki/Hells_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-047",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Copper Canyon, a network of six canyons, is in which country?",
+   "options": [
+    "Mexico",
+    "Peru",
+    "The United States",
+    "Chile"
+   ],
+   "answer": 0,
+   "fact": "It's in the Sierra Madre mountains, with a famous railway, El Chepe, winding through it.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Copper Canyon",
+    "url": "https://en.wikipedia.org/wiki/Copper_Canyon"
+   }
+  },
+  {
+   "id": "landmarks5-048",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Japan's Kita to Yaita Viaduct, one of the longest bridges in the world, carries which famous trains?",
+   "options": [
+    "Bullet trains",
+    "Steam trains",
+    "Freight trains",
+    "Monorail trains"
+   ],
+   "answer": 0,
+   "fact": "It carries the Tōhoku Shinkansen north from Tokyo, and opened in 1982, decades before most of the others in the top ten.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of longest bridges",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_bridges"
+   }
+  },
+  {
+   "id": "landmarks5-049",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Are the Guangzhou CTF Finance Centre and the Tianjin CTF Finance Centre, both among the ten tallest buildings, exactly the same height?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Both are 530 metres tall. They're sister towers, built by the same company.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest buildings",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-050",
+   "category": "landmarks",
+   "type": "yes-no",
+   "prompt": "Is the Burj Khalifa more than 100 metres taller than any other building?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's 828 metres, about 149 metres taller than the next tallest, Merdeka 118.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest buildings",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "landmarks5-051",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Lechuguilla Cave, one of the longest caves in the world, is in which US state?",
+   "options": [
+    "New Mexico",
+    "Arizona",
+    "Texas",
+    "Utah"
+   ],
+   "answer": 0,
+   "fact": "It's in Carlsbad Caverns National Park, and its rare crystal formations are so delicate it's closed to the public.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of longest caves",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_caves"
+   }
+  },
+  {
+   "id": "landmarks5-052",
+   "category": "landmarks",
+   "type": "choice",
+   "prompt": "Shuanghedong, the third-longest cave known, is in which country?",
+   "options": [
+    "China",
+    "Vietnam",
+    "Mexico",
+    "Slovenia"
+   ],
+   "answer": 0,
+   "fact": "It's in Guizhou province, with over 440 km of passages mapped, and it's still growing fast as cavers explore it.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of longest caves",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest_caves"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-001",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the second-largest island in the world?",
+   "options": [
+    "New Guinea",
+    "Borneo",
+    "Madagascar",
+    "Great Britain"
+   ],
+   "answer": 0,
+   "fact": "New Guinea is about 821,000 km². It's split between Indonesia and Papua New Guinea.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-002",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which island is shared by three countries: Indonesia, Malaysia and Brunei?",
+   "options": [
+    "Borneo",
+    "Sumatra",
+    "New Guinea",
+    "Java"
+   ],
+   "answer": 0,
+   "fact": "Borneo is the third-largest island in the world, and home to orangutans and some of the oldest rainforest on Earth.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Borneo",
+    "url": "https://en.wikipedia.org/wiki/Borneo"
+   }
+  },
+  {
+   "id": "geography5-003",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Great Britain is the largest island in Europe. Where does it rank in the world?",
+   "options": [
+    "9th",
+    "3rd",
+    "5th",
+    "15th"
+   ],
+   "answer": 0,
+   "fact": "It's about 209,000 km², just behind Canada's Victoria Island and ahead of Ellesmere Island.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-004",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is Greenland bigger or smaller than the next two largest islands, New Guinea and Borneo, put together?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 0,
+   "fact": "Bigger: Greenland is about 2.17 million km², the other two together about 1.57 million.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-005",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Honshu, the seventh-largest island in the world, belongs to which country?",
+   "options": [
+    "Japan",
+    "Indonesia",
+    "The Philippines",
+    "South Korea"
+   ],
+   "answer": 0,
+   "fact": "Honshu is Japan's main island, home to Tokyo, Osaka and Mount Fuji.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-006",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is Great Britain bigger or smaller than Honshu, Japan's main island?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 1,
+   "fact": "Smaller, by about 18,500 km². Honshu is seventh in the world, Great Britain ninth.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-007",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Madagascar, the fourth-largest island in the world, is in which ocean?",
+   "options": [
+    "The Indian Ocean",
+    "The Atlantic",
+    "The Pacific",
+    "The Southern Ocean"
+   ],
+   "answer": 0,
+   "fact": "It lies off the east coast of Africa. Around 90% of its wildlife is found nowhere else, including every kind of lemur.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-008",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which country has three of the world's ten largest islands?",
+   "options": [
+    "Canada",
+    "Russia",
+    "Indonesia",
+    "Norway"
+   ],
+   "answer": 0,
+   "fact": "Baffin, Victoria and Ellesmere islands, all in the Arctic. Indonesia has parts of three more, but shares two of them.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-009",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is Australia usually counted as the largest island in the world?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "fact": "It's counted as a continent, which is why Greenland is called the largest island.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-010",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Sumatra, the sixth-largest island in the world, belongs to which country?",
+   "options": [
+    "Indonesia",
+    "Malaysia",
+    "The Philippines",
+    "Thailand"
+   ],
+   "answer": 0,
+   "fact": "Indonesia is made up of more than 17,000 islands. Sumatra is home to tigers, rhinos and orangutans.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Sumatra",
+    "url": "https://en.wikipedia.org/wiki/Sumatra"
+   }
+  },
+  {
+   "id": "geography5-011",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the second-deepest lake in the world?",
+   "options": [
+    "Lake Tanganyika",
+    "Lake Victoria",
+    "Lake Superior",
+    "Lake Titicaca"
+   ],
+   "answer": 0,
+   "fact": "It's about 1,470 metres deep, second only to Lake Baikal. It's also the longest freshwater lake, at about 670 km.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of lakes by depth",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth"
+   }
+  },
+  {
+   "id": "geography5-012",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Lake Baikal is only the seventh-largest lake by area. Does it still hold more fresh water than any other lake?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's so deep, over 1,600 metres, that it holds about a fifth of all the unfrozen fresh water on Earth's surface.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake Baikal",
+    "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+   }
+  },
+  {
+   "id": "geography5-013",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Crater Lake, the deepest lake in the United States, is in which state?",
+   "options": [
+    "Oregon",
+    "Washington",
+    "California",
+    "Idaho"
+   ],
+   "answer": 0,
+   "fact": "It fills the crater of a volcano that collapsed about 7,700 years ago, and is about 594 metres deep.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of lakes by depth",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth"
+   }
+  },
+  {
+   "id": "geography5-014",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is there a huge lake hidden under about 4 km of ice in Antarctica?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Lake Vostok is about 250 km long. It's been sealed off from the air for millions of years.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake Vostok",
+    "url": "https://en.wikipedia.org/wiki/Lake_Vostok"
+   }
+  },
+  {
+   "id": "geography5-015",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the only one of the five Great Lakes entirely inside the United States?",
+   "options": [
+    "Lake Michigan",
+    "Lake Superior",
+    "Lake Huron",
+    "Lake Erie"
+   ],
+   "answer": 0,
+   "fact": "The other four are shared with Canada. Michigan is the largest lake that lies wholly within one country.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake Michigan",
+    "url": "https://en.wikipedia.org/wiki/Lake_Michigan"
+   }
+  },
+  {
+   "id": "geography5-016",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Are Lake Michigan and Lake Huron joined, so that some geographers count them as one lake?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "They meet at the Straits of Mackinac and share the same water level. Counted together, they'd be the largest freshwater lake on Earth.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake Michigan–Huron",
+    "url": "https://en.wikipedia.org/wiki/Lake_Michigan–Huron"
+   }
+  },
+  {
+   "id": "geography5-017",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Issyk-Kul, one of the deepest lakes on Earth, is high in the mountains of which country?",
+   "options": [
+    "Kyrgyzstan",
+    "Kazakhstan",
+    "Mongolia",
+    "Nepal"
+   ],
+   "answer": 0,
+   "fact": "It's about 668 metres deep and never freezes, even though it's 1,600 metres up in the Tian Shan mountains.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of lakes by depth",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth"
+   }
+  },
+  {
+   "id": "geography5-018",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the deepest lake in North America?",
+   "options": [
+    "Great Slave Lake",
+    "Lake Superior",
+    "Crater Lake",
+    "Lake Tahoe"
+   ],
+   "answer": 0,
+   "fact": "It's in Canada's Northwest Territories and reaches about 614 metres. Crater Lake is a close second.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of lakes by depth",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_depth"
+   }
+  },
+  {
+   "id": "geography5-019",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Lake Tanganyika is shared by four countries. Which of these is NOT one of them?",
+   "options": [
+    "Kenya",
+    "Tanzania",
+    "Burundi",
+    "Zambia"
+   ],
+   "answer": 0,
+   "fact": "The fourth is the Democratic Republic of the Congo. Kenya shares Lake Victoria instead.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Lake Tanganyika",
+    "url": "https://en.wikipedia.org/wiki/Lake_Tanganyika"
+   }
+  },
+  {
+   "id": "geography5-020",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is the Caspian Sea bigger or smaller than the whole of Germany?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 0,
+   "fact": "Bigger: the Caspian covers about 370,000 km² or more, depending on its water level, and Germany about 357,000.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Caspian Sea",
+    "url": "https://en.wikipedia.org/wiki/Caspian_Sea"
+   }
+  },
+  {
+   "id": "geography5-021",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is Lake Malawi also known as Lake Nyasa?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's called Lake Nyasa in Tanzania and Lago Niassa in Mozambique. It has more kinds of fish than any other lake.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake Malawi",
+    "url": "https://en.wikipedia.org/wiki/Lake_Malawi"
+   }
+  },
+  {
+   "id": "geography5-022",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Great Bear Lake, one of the ten largest lakes on Earth, is in which country?",
+   "options": [
+    "Canada",
+    "Russia",
+    "The United States",
+    "Finland"
+   ],
+   "answer": 0,
+   "fact": "It's the largest lake entirely inside Canada, and sits on the Arctic Circle.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Great Bear Lake",
+    "url": "https://en.wikipedia.org/wiki/Great_Bear_Lake"
+   }
+  },
+  {
+   "id": "geography5-023",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is the Yangtze the longest river that flows through only one country?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It runs about 6,300 km through China, from the Tibetan Plateau to Shanghai.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Yangtze",
+    "url": "https://en.wikipedia.org/wiki/Yangtze"
+   }
+  },
+  {
+   "id": "geography5-024",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which of these rivers is the longest?",
+   "options": [
+    "The Mississippi–Missouri",
+    "The Congo",
+    "The Yellow River",
+    "The Paraná"
+   ],
+   "answer": 0,
+   "fact": "Measured from the source of the Missouri, it's about 6,000 km, fourth in the world. The Yellow River is about 5,460 km.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of river systems by length",
+    "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length"
+   }
+  },
+  {
+   "id": "geography5-025",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Do some scientists argue that the Amazon is longer than the Nile?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It depends where you say each river starts. Most lists still put the Nile first, but some surveys from Peru make the Amazon longer.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Amazon River",
+    "url": "https://en.wikipedia.org/wiki/Amazon_River"
+   }
+  },
+  {
+   "id": "geography5-026",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Into which ocean does the Yenisey, one of the world's longest rivers, flow?",
+   "options": [
+    "The Arctic Ocean",
+    "The Pacific",
+    "The Indian Ocean",
+    "The Atlantic"
+   ],
+   "answer": 0,
+   "fact": "It flows north through Siberia. Its longest branch starts in Mongolia and passes through Lake Baikal.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Yenisey",
+    "url": "https://en.wikipedia.org/wiki/Yenisey"
+   }
+  },
+  {
+   "id": "geography5-027",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which long river forms much of the border between China and Russia?",
+   "options": [
+    "The Amur",
+    "The Yellow River",
+    "The Ob",
+    "The Mekong"
+   ],
+   "answer": 0,
+   "fact": "Its name in Chinese means Black Dragon River.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Amur River",
+    "url": "https://en.wikipedia.org/wiki/Amur_River"
+   }
+  },
+  {
+   "id": "geography5-028",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "The Nile is about 6,650 km long. Is the Congo River more or less than 5,000 km long?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 1,
+   "fact": "Less: about 4,700 km. But it's the deepest river in the world, over 220 metres deep in places.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Congo River",
+    "url": "https://en.wikipedia.org/wiki/Congo_River"
+   }
+  },
+  {
+   "id": "geography5-029",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the Chinese name for the Yellow River?",
+   "options": [
+    "Huang He",
+    "Chang Jiang",
+    "Zhu Jiang",
+    "Lancang"
+   ],
+   "answer": 0,
+   "fact": "Huang He means Yellow River, after the yellow silt it carries. Chang Jiang is the Chinese name for the Yangtze.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Yellow River",
+    "url": "https://en.wikipedia.org/wiki/Yellow_River"
+   }
+  },
+  {
+   "id": "geography5-030",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is the Mississippi–Missouri river system longer or shorter than the Yangtze?",
+   "options": [
+    "Longer",
+    "Shorter"
+   ],
+   "answer": 1,
+   "fact": "Shorter, by a few hundred kilometres. The Yangtze is third in the world, the Mississippi–Missouri fourth.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of river systems by length",
+    "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length"
+   }
+  },
+  {
+   "id": "geography5-031",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is the Sahara the largest desert in the world?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "fact": "It's the largest hot desert. A desert just means very little rain or snow falls, so Antarctica and the Arctic are both bigger.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-032",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the second-largest desert in the world?",
+   "options": [
+    "The Arctic",
+    "The Sahara",
+    "The Arabian Desert",
+    "The Gobi"
+   ],
+   "answer": 0,
+   "fact": "Antarctica is first and the Arctic second. The Sahara, at about 9 million km², is third.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-033",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the largest desert in the United States?",
+   "options": [
+    "The Great Basin",
+    "The Mojave",
+    "The Sonoran",
+    "The Chihuahuan"
+   ],
+   "answer": 0,
+   "fact": "It covers much of Nevada and Utah. It's a cold desert, and most of its snow falls in winter.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-034",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Does the Gobi Desert have freezing winters?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Summers can top 40 °C, but in winter it can drop below −40 °C, and it sometimes snows on the dunes.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Gobi Desert",
+    "url": "https://en.wikipedia.org/wiki/Gobi_Desert"
+   }
+  },
+  {
+   "id": "geography5-035",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "The Kalahari Desert covers much of which country?",
+   "options": [
+    "Botswana",
+    "Kenya",
+    "Egypt",
+    "Morocco"
+   ],
+   "answer": 0,
+   "fact": "It also spreads into Namibia and South Africa. It gets enough rain in places to be called a semi-desert.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Kalahari Desert",
+    "url": "https://en.wikipedia.org/wiki/Kalahari_Desert"
+   }
+  },
+  {
+   "id": "geography5-036",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is the Arabian Desert bigger or smaller than the Gobi?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 0,
+   "fact": "Bigger: about 2.3 million km² against about 1.3 million.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-037",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "The Great Victoria, Great Sandy and Gibson deserts are all in which country?",
+   "options": [
+    "Australia",
+    "Namibia",
+    "Chile",
+    "Mongolia"
+   ],
+   "answer": 0,
+   "fact": "Australia has ten named deserts. Taken together they cover about a fifth of the country.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Deserts of Australia",
+    "url": "https://en.wikipedia.org/wiki/Deserts_of_Australia"
+   }
+  },
+  {
+   "id": "geography5-038",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "The Patagonian Desert is mostly in which country?",
+   "options": [
+    "Argentina",
+    "Chile",
+    "Peru",
+    "Bolivia"
+   ],
+   "answer": 0,
+   "fact": "It's the largest desert in the Americas, cold and windy, and sits in the rain shadow of the Andes.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Patagonian Desert",
+    "url": "https://en.wikipedia.org/wiki/Patagonian_Desert"
+   }
+  },
+  {
+   "id": "geography5-039",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Leaving out the polar regions, the largest glacier on Earth is in which US state?",
+   "options": [
+    "Alaska",
+    "Montana",
+    "Washington",
+    "Colorado"
+   ],
+   "answer": 0,
+   "fact": "The Malaspina Glacier spreads out across a flat coastal plain like a giant pancake, bigger than the state of Rhode Island.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Malaspina Glacier",
+    "url": "https://en.wikipedia.org/wiki/Malaspina_Glacier"
+   }
+  },
+  {
+   "id": "geography5-040",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which Canadian Arctic island has three of the ten largest ice caps on Earth, outside the great ice sheets?",
+   "options": [
+    "Ellesmere Island",
+    "Baffin Island",
+    "Victoria Island",
+    "Newfoundland"
+   ],
+   "answer": 0,
+   "fact": "The Northern Ellesmere Icefield, the Prince of Wales Icefield and the Agassiz Ice Cap.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Ellesmere Island",
+    "url": "https://en.wikipedia.org/wiki/Ellesmere_Island"
+   }
+  },
+  {
+   "id": "geography5-041",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "The Southern Patagonian Icefield, the largest in the Southern Hemisphere outside Antarctica, is shared by Chile and which country?",
+   "options": [
+    "Argentina",
+    "Peru",
+    "Bolivia",
+    "Uruguay"
+   ],
+   "answer": 0,
+   "fact": "It feeds the Perito Moreno Glacier, famous for great chunks of ice crashing into the lake below.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Southern Patagonian Ice Field",
+    "url": "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"
+   }
+  },
+  {
+   "id": "geography5-042",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Are the ice sheets covering Antarctica and Greenland the only two ice sheets on Earth today?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "During the last Ice Age there were more, covering much of North America and northern Europe, including Britain.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Ice sheet",
+    "url": "https://en.wikipedia.org/wiki/Ice_sheet"
+   }
+  },
+  {
+   "id": "geography5-043",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which trench holds the second-deepest point in the ocean?",
+   "options": [
+    "The Tonga Trench",
+    "The Puerto Rico Trench",
+    "The Java Trench",
+    "The Philippine Trench"
+   ],
+   "answer": 0,
+   "fact": "Its Horizon Deep is about 10,800 metres down, just over 100 metres shallower than the bottom of the Mariana Trench.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Tonga Trench",
+    "url": "https://en.wikipedia.org/wiki/Tonga_Trench"
+   }
+  },
+  {
+   "id": "geography5-044",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Are all ten of the deepest ocean trenches in the Pacific?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The Pacific is ringed by places where one plate of Earth's crust dives under another, which is what makes trenches.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Oceanic trench",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_trench"
+   }
+  },
+  {
+   "id": "geography5-045",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Where is the deepest point in the Atlantic Ocean?",
+   "options": [
+    "The Puerto Rico Trench",
+    "The Mid-Atlantic Ridge",
+    "Off the coast of Iceland",
+    "Off the coast of Portugal"
+   ],
+   "answer": 0,
+   "fact": "It's about 8,400 metres deep. The Mid-Atlantic Ridge is the opposite: an underwater mountain range.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Puerto Rico Trench",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Rico_Trench"
+   }
+  },
+  {
+   "id": "geography5-046",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Did anyone reach the bottom of the Philippine Trench before 2021?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "fact": "The first crewed dive to its deepest point, the Emden Deep, was in March 2021. It's about 10 km down.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Emden Deep",
+    "url": "https://en.wikipedia.org/wiki/Emden_Deep"
+   }
+  },
+  {
+   "id": "geography5-047",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Where was the hottest air temperature ever officially recorded, 56.7 °C?",
+   "options": [
+    "Death Valley, USA",
+    "Al Aziziyah, Libya",
+    "Mitribah, Kuwait",
+    "Oodnadatta, Australia"
+   ],
+   "answer": 0,
+   "fact": "It was recorded at Furnace Creek in July 1913. Libya held the record until 2012, when experts threw out its 1922 reading.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "World Meteorological Organization: Highest temperature",
+    "url": "https://wmo.int/asu-map?map=Temp_001"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-048",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Has a temperature above 15 °C ever been recorded in Antarctica?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "18.3 °C on the mainland in 2020, and 19.8 °C on Signy Island, just offshore, in 1982.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "World Meteorological Organization: weather and climate extremes",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-049",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which country holds Europe's hottest recorded temperature, 48.8 °C, set in 2021?",
+   "options": [
+    "Italy",
+    "Spain",
+    "Greece",
+    "Portugal"
+   ],
+   "answer": 0,
+   "fact": "It was measured near Syracuse, in Sicily, on 11 August 2021.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "World Meteorological Organization: weather and climate extremes",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-050",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Asia's coldest recorded temperature, −67.8 °C, was measured in 1892 in which Siberian town?",
+   "options": [
+    "Verkhoyansk",
+    "Murmansk",
+    "Norilsk",
+    "Novosibirsk"
+   ],
+   "answer": 0,
+   "fact": "Verkhoyansk also gets very hot summers, so it has one of the widest temperature ranges of anywhere on Earth.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "World Meteorological Organization: weather and climate extremes",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf"
+   }
+  },
+  {
+   "id": "geography5-051",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Asia's record high is 53.9 °C, set in Kuwait in 2016. Is Australia's record high higher or lower?",
+   "options": [
+    "Higher",
+    "Lower"
+   ],
+   "answer": 1,
+   "fact": "Lower: 50.7 °C, at Oodnadatta in South Australia in 1960.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "World Meteorological Organization: weather and climate extremes",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-052",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Was the hottest temperature ever recorded on Earth set more than 100 years ago?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It was 10 July 1913. Some weather historians doubt the reading, but the World Meteorological Organization still accepts it.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "World Meteorological Organization: Highest temperature",
+    "url": "https://wmo.int/asu-map?map=Temp_001"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-053",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Africa's hottest recorded temperature, 55 °C, was measured in 1931 in which country?",
+   "options": [
+    "Tunisia",
+    "Egypt",
+    "Sudan",
+    "Algeria"
+   ],
+   "answer": 0,
+   "fact": "It was at Kebili, on the edge of the Sahara.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "World Meteorological Organization: weather and climate extremes",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "geography5-054",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which is the world's second-largest rainforest?",
+   "options": [
+    "The Congo rainforest",
+    "The Daintree",
+    "The forests of Borneo",
+    "The New Guinea rainforest"
+   ],
+   "answer": 0,
+   "fact": "It spreads across six countries in Central Africa. The Amazon is still more than three times its size.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Congolian rainforests",
+    "url": "https://en.wikipedia.org/wiki/Congolian_rainforests"
+   }
+  },
+  {
+   "id": "geography5-055",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is most of the Congo rainforest in the Democratic Republic of the Congo?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "About 60% of it. It's home to gorillas, forest elephants and bonobos.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Congolian rainforests",
+    "url": "https://en.wikipedia.org/wiki/Congolian_rainforests"
+   }
+  },
+  {
+   "id": "geography5-056",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Does any tropical rainforest grow in Australia?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The Daintree in Queensland is one of the oldest rainforests on Earth, around 180 million years old.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Daintree Rainforest",
+    "url": "https://en.wikipedia.org/wiki/Daintree_Rainforest"
+   }
+  },
+  {
+   "id": "geography5-057",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which country has the most coral reef?",
+   "options": [
+    "Indonesia",
+    "Australia",
+    "The Maldives",
+    "Fiji"
+   ],
+   "answer": 0,
+   "fact": "Indonesia has about 51,000 km² of reef, just ahead of Australia, home of the Great Barrier Reef. Figures are from the UN's world map of reefs.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "World Population Review: Countries with coral reefs, from the UN World Atlas of Coral Reefs",
+    "url": "https://worldpopulationreview.com/country-rankings/countries-with-coral-reefs"
+   },
+   "asOf": "2026"
+  },
+  {
+   "id": "geography5-058",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Does France have more coral reef than Fiji or the Maldives?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Its reefs are in overseas territories such as New Caledonia and French Polynesia. That puts it fourth in the world.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "World Population Review: Countries with coral reefs, from the UN World Atlas of Coral Reefs",
+    "url": "https://worldpopulationreview.com/country-rankings/countries-with-coral-reefs"
+   }
+  },
+  {
+   "id": "geography5-059",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which country is built almost entirely on coral atolls?",
+   "options": [
+    "The Maldives",
+    "Fiji",
+    "Sri Lanka",
+    "Mauritius"
+   ],
+   "answer": 0,
+   "fact": "Its 1,000 or so islands sit on rings of coral reef. The highest natural point is only about 2.4 metres above sea level.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Maldives",
+    "url": "https://en.wikipedia.org/wiki/Maldives"
+   }
+  },
+  {
+   "id": "geography5-060",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "Is Lake Superior bigger or smaller than Scotland?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 0,
+   "fact": "Bigger: Lake Superior covers about 82,000 km², Scotland about 78,000.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Lake Superior",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   }
+  },
+  {
+   "id": "geography5-061",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is the water of the Caspian Sea salty?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's about a third as salty as the ocean. That, and its size, is why it's called a sea even though it's a lake.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Caspian Sea",
+    "url": "https://en.wikipedia.org/wiki/Caspian_Sea"
+   }
+  },
+  {
+   "id": "geography5-062",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "The Paraná, one of the ten longest rivers on Earth, flows through Brazil, Paraguay and which other country?",
+   "options": [
+    "Argentina",
+    "Chile",
+    "Bolivia",
+    "Peru"
+   ],
+   "answer": 0,
+   "fact": "It runs past Rosario and ends in the wide estuary of the Río de la Plata, near Buenos Aires.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Paraná River",
+    "url": "https://en.wikipedia.org/wiki/Paraná_River"
+   }
+  },
+  {
+   "id": "geography5-063",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Which desert covers most of Saudi Arabia, Yemen and Oman?",
+   "options": [
+    "The Arabian Desert",
+    "The Sahara",
+    "The Thar Desert",
+    "The Gobi"
+   ],
+   "answer": 0,
+   "fact": "It's the fifth-largest desert in the world and holds the Empty Quarter, the largest unbroken stretch of sand on Earth.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-064",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Antarctica counts as the largest desert on Earth. Roughly how big is it?",
+   "options": [
+    "14 million km²",
+    "1.4 million km²",
+    "4 million km²",
+    "40 million km²"
+   ],
+   "answer": 0,
+   "fact": "That's roughly one and a half times the size of the United States.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+   }
+  },
+  {
+   "id": "geography5-065",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "Greenland is the largest island in the world. About how much of it is covered in ice?",
+   "options": [
+    "About four-fifths",
+    "About a quarter",
+    "About half",
+    "All of it"
+   ],
+   "answer": 0,
+   "fact": "Its ice sheet is up to 3 km thick. Most people live along the south-west coast, where the land is clear of ice.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Greenland",
+    "url": "https://en.wikipedia.org/wiki/Greenland"
+   }
+  },
+  {
+   "id": "geography5-066",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Is Baffin Island, in the Canadian Arctic, more than twice the size of Great Britain?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's about 507,000 km², against about 209,000. It's the fifth-largest island on Earth, but home to only about 13,000 people.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Britannica: The largest islands in the world",
+    "url": "https://www.britannica.com/list/the-largest-islands-in-the-world"
+   }
+  },
+  {
+   "id": "geography5-067",
+   "category": "geography",
+   "type": "yes-no",
+   "prompt": "Alexander Island, off the coast of Antarctica, is covered by an ice cap more than twice the size of Wales.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "fact": "Its ice covers about 47,000 km². Wales is about 21,000 km².",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Alexander Island",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Island"
+   }
+  },
+  {
+   "id": "geography5-068",
+   "category": "geography",
+   "type": "higher-lower",
+   "prompt": "The Amazon rainforest covers about 5.5 million km². Is that bigger or smaller than the whole of India?",
+   "options": [
+    "Bigger",
+    "Smaller"
+   ],
+   "answer": 0,
+   "fact": "Bigger: India is about 3.3 million km². The Amazon spreads across nine countries.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Amazon rainforest",
+    "url": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+   }
+  },
+  {
+   "id": "geography5-069",
+   "category": "geography",
+   "type": "choice",
+   "prompt": "What is a lake like Lake Vostok, trapped under thick ice, called?",
+   "options": [
+    "A subglacial lake",
+    "A tarn",
+    "An oxbow lake",
+    "A lagoon"
+   ],
+   "answer": 0,
+   "fact": "Hundreds have been found under the Antarctic ice using radar. Vostok is the largest.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Subglacial lake",
+    "url": "https://en.wikipedia.org/wiki/Subglacial_lake"
+   }
+  },
+  {
+   "id": "nature5-001",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "Which is the biggest kind of tree on Earth by volume?",
+   "options": [
+    "The giant sequoia",
+    "The coast redwood",
+    "The baobab",
+    "The oak"
+   ],
+   "answer": 0,
+   "fact": "Redwoods grow taller, but sequoias have far thicker trunks. The biggest, General Sherman, has more wood than any other single tree.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Sequoiadendron giganteum",
+    "url": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum"
+   }
+  },
+  {
+   "id": "nature5-002",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "The yellow meranti is the tallest kind of tropical tree. On which island does the tallest one grow?",
+   "options": [
+    "Borneo",
+    "Madagascar",
+    "New Guinea",
+    "Sri Lanka"
+   ],
+   "answer": 0,
+   "fact": "Named Menara, it's about 98 metres tall, in Sabah, Malaysia. It was found using lasers fired from a plane.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Menara (tree)",
+    "url": "https://en.wikipedia.org/wiki/Menara_(tree)"
+   }
+  },
+  {
+   "id": "nature5-003",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "In 2023, scientists found Asia's tallest known tree, over 100 metres high, in which country?",
+   "options": [
+    "China",
+    "India",
+    "Nepal",
+    "Indonesia"
+   ],
+   "answer": 0,
+   "fact": "It's a cypress in a deep canyon in Tibet, measured at 102.3 metres.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: List of tallest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_trees"
+   }
+  },
+  {
+   "id": "nature5-004",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "The Llangernyw Yew, thought to be 4,000 to 5,000 years old, grows in a churchyard in which country?",
+   "options": [
+    "Wales",
+    "Scotland",
+    "Ireland",
+    "England"
+   ],
+   "answer": 0,
+   "fact": "Its age is estimated from the size of its trunk. It's hollow, so its rings can't be counted.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Llangernyw Yew",
+    "url": "https://en.wikipedia.org/wiki/Llangernyw_Yew"
+   }
+  },
+  {
+   "id": "nature5-005",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Scientists still argue over which living tree is the oldest in the world.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "fact": "A bristlecone pine called Methuselah has been dated by its rings to over 4,800 years. A cypress in Chile may be older, but that's only an estimate.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of oldest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_oldest_trees"
+   }
+  },
+  {
+   "id": "nature5-006",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "The mountain ash, one of the tallest trees on Earth, is a kind of what?",
+   "options": [
+    "Eucalyptus",
+    "Pine",
+    "Oak",
+    "Palm"
+   ],
+   "answer": 0,
+   "fact": "It grows in Tasmania and Victoria in Australia. The tallest, Centurion, reached 100.5 metres before a bushfire burned off its top.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_trees"
+   }
+  },
+  {
+   "id": "nature5-007",
+   "category": "nature",
+   "type": "higher-lower",
+   "prompt": "Is the tallest known giant sequoia taller or shorter than the tallest coast redwood?",
+   "options": [
+    "Taller",
+    "Shorter"
+   ],
+   "answer": 1,
+   "fact": "Shorter: about 96 metres against 116. Sequoias win on bulk, redwoods on height.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_trees"
+   }
+  },
+  {
+   "id": "nature5-008",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Is the Sitka spruce, a tree from the Pacific coast of North America, one of the three tallest kinds of tree?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The tallest known Sitka spruce is about 100 metres, in the same Californian park as the tallest redwood.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_trees"
+   }
+  },
+  {
+   "id": "nature5-009",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "Which is the longest-living mammal known?",
+   "options": [
+    "The bowhead whale",
+    "The blue whale",
+    "The elephant",
+    "The orca"
+   ],
+   "answer": 0,
+   "fact": "One was found to be about 211 years old. Its age was worked out from proteins in its eyes.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Bowhead whale",
+    "url": "https://en.wikipedia.org/wiki/Bowhead_whale"
+   }
+  },
+  {
+   "id": "nature5-010",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "The oldest animal ever found, aged 507, was what?",
+   "options": [
+    "A clam",
+    "A tortoise",
+    "A shark",
+    "A whale"
+   ],
+   "answer": 0,
+   "fact": "Scientists named it Ming and counted the yearly growth bands in its shell. It was born in 1499.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Ming (clam)",
+    "url": "https://en.wikipedia.org/wiki/Ming_(clam)"
+   }
+  },
+  {
+   "id": "nature5-011",
+   "category": "nature",
+   "type": "higher-lower",
+   "prompt": "Jonathan, a giant tortoise, is the oldest known living land animal. Is he thought to be more or less than 150 years old?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: around 194. He was already fully grown when he arrived on his island home in 1882.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Guinness World Records: Oldest land animal (living)",
+    "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "nature5-012",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "Jonathan the tortoise, the oldest known living land animal, lives on which remote British island?",
+   "options": [
+    "Saint Helena",
+    "Ascension Island",
+    "Tristan da Cunha",
+    "The Falkland Islands"
+   ],
+   "answer": 0,
+   "fact": "He lives in the grounds of the governor's house. Napoleon was exiled to the same island.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Jonathan (tortoise)",
+    "url": "https://en.wikipedia.org/wiki/Jonathan_(tortoise)"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "nature5-013",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "Which of these fish can live for over 200 years?",
+   "options": [
+    "The rougheye rockfish",
+    "The goldfish",
+    "The salmon",
+    "The cod"
+   ],
+   "answer": 0,
+   "fact": "It lives deep in the North Pacific and shows hardly any signs of ageing.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Rougheye rockfish",
+    "url": "https://en.wikipedia.org/wiki/Rougheye_rockfish"
+   }
+  },
+  {
+   "id": "nature5-014",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Can a red sea urchin live to about 200 years old?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "Red sea urchins off the Pacific coast of North America can live that long, and old ones are still able to breed.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Mesocentrotus franciscanus",
+    "url": "https://en.wikipedia.org/wiki/Mesocentrotus_franciscanus"
+   }
+  },
+  {
+   "id": "nature5-015",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Can a lake sturgeon live for more than 150 years?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The oldest known was about 152. These big North American fish have hardly changed since the age of the dinosaurs.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Lake sturgeon",
+    "url": "https://en.wikipedia.org/wiki/Lake_sturgeon"
+   }
+  },
+  {
+   "id": "nature5-016",
+   "category": "nature",
+   "type": "choice",
+   "prompt": "The tallest tree in the Amazon, an angelim vermelho about 88 metres tall, grows in which country?",
+   "options": [
+    "Brazil",
+    "Peru",
+    "Colombia",
+    "Ecuador"
+   ],
+   "answer": 0,
+   "fact": "It was found in 2019 using satellite and laser surveys, on the border of the states of Amapá and Pará.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: List of tallest trees",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_trees"
+   }
+  },
+  {
+   "id": "nature5-017",
+   "category": "nature",
+   "type": "higher-lower",
+   "prompt": "A Galápagos tortoise is known to have lived to about 177. Is that more or less than the oldest person on record?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More. The oldest person whose age has been proved, Jeanne Calment of France, lived to 122.",
+   "era": "timeless",
+   "difficulty": 1,
+   "source": {
+    "name": "Wikipedia: Galápagos tortoise",
+    "url": "https://en.wikipedia.org/wiki/Galápagos_tortoise"
+   },
+   "asOf": "2026-11"
+  },
+  {
+   "id": "nature5-018",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Can the orange roughy, a deep-sea fish, live for about 150 years?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The oldest known was about 149. Because they grow so slowly, they were easily overfished in the 1980s and 90s.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Orange roughy",
+    "url": "https://en.wikipedia.org/wiki/Orange_roughy"
+   }
+  },
+  {
+   "id": "nature5-019",
+   "category": "nature",
+   "type": "yes-no",
+   "prompt": "Did scientists accidentally kill Ming, the 507-year-old clam, while studying it?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It died in 2006 when scientists brought it up from the seabed off Iceland, before anyone knew how old it was.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Ming (clam)",
+    "url": "https://en.wikipedia.org/wiki/Ming_(clam)"
+   }
+  },
+  {
+   "id": "art5-001",
+   "category": "art",
+   "type": "yes-no",
+   "prompt": "Were three London museums among the ten most visited in the world in 2025?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "The British Museum, Tate Modern and the National Gallery, in a survey by The Art Newspaper.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-002",
+   "category": "art",
+   "type": "choice",
+   "prompt": "Which Asian museum's visitor numbers jumped by about 70% in 2025, putting it in the world's top five?",
+   "options": [
+    "The National Museum of Korea",
+    "The Tokyo National Museum",
+    "The National Palace Museum in Taipei",
+    "The National Museum of Singapore"
+   ],
+   "answer": 0,
+   "fact": "It had about 6.5 million visitors in 2025, up from 3.8 million, ahead of even the British Museum.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-003",
+   "category": "art",
+   "type": "higher-lower",
+   "prompt": "The Louvre had about 9 million visitors in 2025. Did the British Museum have more or less than 6 million?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: about 6.4 million, fourth in the world that year.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-004",
+   "category": "art",
+   "type": "choice",
+   "prompt": "Which Mexico City museum, home of the giant Aztec Sun Stone, had over 5 million visitors in 2025?",
+   "options": [
+    "The National Museum of Anthropology",
+    "The Frida Kahlo Museum",
+    "The Soumaya Museum",
+    "The Templo Mayor Museum"
+   ],
+   "answer": 0,
+   "fact": "It was among the ten most visited museums in the world that year.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: National Museum of Anthropology (Mexico)",
+    "url": "https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Mexico)"
+   }
+  },
+  {
+   "id": "art5-005",
+   "category": "art",
+   "type": "higher-lower",
+   "prompt": "Which had more visitors in 2025: Tate Modern or the National Gallery?",
+   "options": [
+    "Tate Modern",
+    "The National Gallery"
+   ],
+   "answer": 0,
+   "fact": "Tate Modern, with about 4.5 million against 4.1 million. Both were in the world's top ten.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-006",
+   "category": "art",
+   "type": "yes-no",
+   "prompt": "Did the Vatican Museums get more visitors than the British Museum in 2025?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "About 6.9 million against 6.4 million. Only the Louvre had more.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-007",
+   "category": "art",
+   "type": "choice",
+   "prompt": "Which St Petersburg museum of Russian art had over 5 million visitors in 2025, more than the Hermitage?",
+   "options": [
+    "The State Russian Museum",
+    "The Fabergé Museum",
+    "The Tretyakov Gallery",
+    "The Pushkin Museum"
+   ],
+   "answer": 0,
+   "fact": "It was sixth in the world that year. The Tretyakov and the Pushkin are both in Moscow.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-008",
+   "category": "art",
+   "type": "higher-lower",
+   "prompt": "Did the Metropolitan Museum of Art in New York have more or fewer than 5 million visitors in 2025?",
+   "options": [
+    "More",
+    "Fewer"
+   ],
+   "answer": 0,
+   "fact": "More: about 6 million at its main building on Fifth Avenue, the most of any museum in the Americas that reported.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "art5-009",
+   "category": "art",
+   "type": "yes-no",
+   "prompt": "Shanghai Museum East only opened in 2024. Was it among the ten most visited museums in the world in 2025?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It had about 4.6 million visitors in its first full year, eighth in the world.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "The Art Newspaper: The world's most visited museums in 2025",
+    "url": "https://www.theartnewspaper.com/2026/03/31/exclusive-the-worlds-100-most-visited-museums-in-2025-new-museums-a-big-hit-with-visitors"
+   }
+  },
+  {
+   "id": "space5-001",
+   "category": "space",
+   "type": "choice",
+   "prompt": "Which is the largest confirmed asteroid impact crater on Earth?",
+   "options": [
+    "Vredefort, South Africa",
+    "Chicxulub, Mexico",
+    "Sudbury, Canada",
+    "Meteor Crater, USA"
+   ],
+   "answer": 0,
+   "fact": "It's about 2 billion years old, so it's also the oldest known. Erosion has worn it down, so its original size is still debated.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Vredefort impact structure",
+    "url": "https://en.wikipedia.org/wiki/Vredefort_impact_structure"
+   }
+  },
+  {
+   "id": "space5-002",
+   "category": "space",
+   "type": "choice",
+   "prompt": "The asteroid that wiped out the dinosaurs left a crater under which peninsula?",
+   "options": [
+    "The Yucatán Peninsula",
+    "Florida",
+    "Baja California",
+    "The Iberian Peninsula"
+   ],
+   "answer": 0,
+   "fact": "The Chicxulub crater, in Mexico, is buried under the Yucatán and the Gulf of Mexico. The impact was 66 million years ago.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Chicxulub crater",
+    "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   }
+  },
+  {
+   "id": "space5-003",
+   "category": "space",
+   "type": "yes-no",
+   "prompt": "Is Canada's Manicouagan crater now a giant ring-shaped lake?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "fact": "It's about 70 km across and easy to spot from space. Astronauts call it the eye of Quebec.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Manicouagan Reservoir",
+    "url": "https://en.wikipedia.org/wiki/Manicouagan_Reservoir"
+   }
+  },
+  {
+   "id": "space5-004",
+   "category": "space",
+   "type": "choice",
+   "prompt": "Sudbury, in Canada, is built around an ancient impact crater. What metal is it famous for mining?",
+   "options": [
+    "Nickel",
+    "Gold",
+    "Silver",
+    "Iron"
+   ],
+   "answer": 0,
+   "fact": "The impact, about 1.85 billion years ago, melted the rock and left rich ores behind.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Sudbury Basin",
+    "url": "https://en.wikipedia.org/wiki/Sudbury_Basin"
+   }
+  },
+  {
+   "id": "space5-005",
+   "category": "space",
+   "type": "higher-lower",
+   "prompt": "The dinosaur-killing impact was 66 million years ago. Is South Africa's Vredefort crater more or less than a billion years old?",
+   "options": [
+    "More",
+    "Less"
+   ],
+   "answer": 0,
+   "fact": "More: about 2 billion years, older than any other known crater.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Vredefort impact structure",
+    "url": "https://en.wikipedia.org/wiki/Vredefort_impact_structure"
+   }
+  },
+  {
+   "id": "space5-006",
+   "category": "space",
+   "type": "choice",
+   "prompt": "Roughly how wide is the Chicxulub crater, left by the impact that killed off the dinosaurs?",
+   "options": [
+    "150 km",
+    "5 km",
+    "15 km",
+    "1,500 km"
+   ],
+   "answer": 0,
+   "fact": "The asteroid itself was about 10 km wide.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Chicxulub crater",
+    "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   }
+  },
+  {
+   "id": "space5-007",
+   "category": "space",
+   "type": "yes-no",
+   "prompt": "Can you see any sign of Australia's Tookoonooka crater from the ground?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "fact": "It's about 55 km across, but buried under younger rock. It was found by oil explorers using seismic surveys.",
+   "era": "timeless",
+   "difficulty": 2,
+   "source": {
+    "name": "Wikipedia: Tookoonooka crater",
+    "url": "https://en.wikipedia.org/wiki/Tookoonooka_crater"
+   }
+  },
+  {
+   "id": "space5-008",
+   "category": "space",
+   "type": "choice",
+   "prompt": "Popigai, one of the largest impact craters on Earth, is in which country?",
+   "options": [
+    "Russia",
+    "Canada",
+    "Australia",
+    "The United States"
+   ],
+   "answer": 0,
+   "fact": "It's in Siberia. The impact, about 36 million years ago, squeezed graphite into tiny diamonds, and the crater is full of them.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Popigai crater",
+    "url": "https://en.wikipedia.org/wiki/Popigai_crater"
+   }
+  },
+  {
+   "id": "space5-009",
+   "category": "space",
+   "type": "choice",
+   "prompt": "Acraman, one of the ten largest impact craters on Earth, is in which country?",
+   "options": [
+    "Australia",
+    "Canada",
+    "Mexico",
+    "South Africa"
+   ],
+   "answer": 0,
+   "fact": "It's in South Australia, about 590 million years old. Today a salt lake fills its centre.",
+   "era": "timeless",
+   "difficulty": 3,
+   "source": {
+    "name": "Wikipedia: Acraman crater",
+    "url": "https://en.wikipedia.org/wiki/Acraman_crater"
    }
   }
  ]
