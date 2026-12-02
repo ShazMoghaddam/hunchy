@@ -1,5 +1,29 @@
 # Changelog
 
+## v1.4.0 (2026-12-02)
+
+**158 new questions about the world's record-breakers, taking the bank to 2,365.** They come from
+[World in Charts](https://github.com/ShazMoghaddam/world-in-charts), Shaz Moghaddam's researched top 10 lists of the
+natural and built world, and go beyond the famous number ones to the surprises further down the lists.
+
+- **Geography (+69):** islands, lakes, rivers, deserts, ice caps, ocean trenches, rainforests, coral reefs and the
+  hottest and coldest temperatures ever recorded. Is Great Britain bigger than Japan's main island? Which country has
+  the most coral reef? (Not Australia.)
+- **Cities & Landmarks (+52):** the highest mountains and active volcanoes, the tallest waterfalls, the deepest
+  canyons, the longest caves and bridges, and the world's tallest skyscrapers.
+- **Nature & Animals (+19):** the tallest and oldest trees, and the longest-living animals, from a clam that lived to 507 to
+  Jonathan the tortoise.
+- **Art & Culture (+9):** the world's most visited museums in 2025, from The Art Newspaper's annual survey.
+- **Space (+9):** the largest asteroid craters on Earth, including the one that ended the dinosaurs.
+- **Checked twice.** World in Charts was the first check, and every question links to a source that states its
+  answer. The key facts were checked again against those sources: the World Meteorological Organization, Britannica,
+  The Art Newspaper, NASA and Guinness World Records. Rankings World in Charts marks as disputed are only asked about in
+  ways every source agrees on, and anything that can change says when it was last checked. See `questions/CHECKS.md`.
+- **No giveaways.** Every new question was checked against the facts shown after every other question, and seven facts
+  were rewritten so they don't hand over another answer. One new question was dropped for the same reason, and one
+  replaced because an older question already covered it.
+- The README, page description, banner and social preview now say 2,300+, and the README credits World in Charts.
+
 ## v1.3.0 (2026-11-13)
 
 A much bigger question bank: **2,207 questions, up from 1,630**. The 577 new ones lean into film, music, art and
