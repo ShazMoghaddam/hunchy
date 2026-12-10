@@ -20,7 +20,7 @@
   "cartoons": "Cartoons & Animation",
   "words": "Words & Language"
  },
- "count": 2365,
+ "count": 2360,
  "questions": [
   {
    "id": "geo-capital-01",
@@ -11887,26 +11887,6 @@
    "asOf": "2025"
   },
   {
-   "id": "art-024",
-   "category": "art",
-   "type": "choice",
-   "prompt": "Which alphabet do Russian, Ukrainian and Bulgarian use?",
-   "options": [
-    "Cyrillic",
-    "Latin",
-    "Greek",
-    "Arabic"
-   ],
-   "answer": 0,
-   "fact": "The Cyrillic alphabet is named after Saint Cyril, a Byzantine monk from the 800s.",
-   "era": "timeless",
-   "difficulty": 3,
-   "source": {
-    "name": "Wikipedia: Cyrillic script",
-    "url": "https://en.wikipedia.org/wiki/Cyrillic_script"
-   }
-  },
-  {
    "id": "art-025",
    "category": "art",
    "type": "choice",
@@ -13245,26 +13225,6 @@
    }
   },
   {
-   "id": "inventions-022",
-   "category": "inventions",
-   "type": "choice",
-   "prompt": "What does 'www' stand for in a web address?",
-   "options": [
-    "World Wide Web",
-    "Wide World Website",
-    "Web Within Web",
-    "World Web Window"
-   ],
-   "answer": 0,
-   "fact": "Tim Berners-Lee published the first website in 1991. A copy of it is still online.",
-   "era": "modern",
-   "difficulty": 1,
-   "source": {
-    "name": "Wikipedia: World Wide Web",
-    "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
-   }
-  },
-  {
    "id": "inventions-023",
    "category": "inventions",
    "type": "choice",
@@ -13501,26 +13461,6 @@
    "source": {
     "name": "Wikipedia: Facebook",
     "url": "https://en.wikipedia.org/wiki/Facebook"
-   }
-  },
-  {
-   "id": "inventions-035",
-   "category": "inventions",
-   "type": "choice",
-   "prompt": "Which NASA rover has been exploring Mars since 2021?",
-   "options": [
-    "Perseverance",
-    "Curiosity",
-    "Sojourner",
-    "Spirit"
-   ],
-   "answer": 0,
-   "fact": "Perseverance landed in February 2021, carrying a small helicopter called Ingenuity.",
-   "era": "modern",
-   "difficulty": 3,
-   "source": {
-    "name": "Wikipedia: Perseverance (rover)",
-    "url": "https://en.wikipedia.org/wiki/Perseverance_(rover)"
    }
   },
   {
@@ -21848,26 +21788,6 @@
    "source": {
     "name": "Wikipedia: Romeo and Juliet",
     "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
-   }
-  },
-  {
-   "id": "people2-014",
-   "category": "people",
-   "type": "choice",
-   "prompt": "Which author created the detective Sherlock Holmes?",
-   "options": [
-    "Arthur Conan Doyle",
-    "Agatha Christie",
-    "Charles Dickens",
-    "Robert Louis Stevenson"
-   ],
-   "answer": 0,
-   "fact": "Conan Doyle was a doctor, and based Holmes partly on one of his teachers in Edinburgh.",
-   "era": "timeless",
-   "difficulty": 2,
-   "source": {
-    "name": "Wikipedia: Arthur Conan Doyle",
-    "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
    }
   },
   {
@@ -42137,24 +42057,6 @@
    "source": {
     "name": "Wikipedia: Banana equivalent dose",
     "url": "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
-   }
-  },
-  {
-   "id": "food4-012",
-   "category": "food",
-   "type": "yes-no",
-   "prompt": "Is a tomato a fruit?",
-   "options": [
-    "Yes",
-    "No"
-   ],
-   "answer": 0,
-   "fact": "To a botanist, yes, because it grows from a flower and holds seeds. Cooks treat it as a vegetable.",
-   "era": "timeless",
-   "difficulty": 1,
-   "source": {
-    "name": "Wikipedia: Tomato",
-    "url": "https://en.wikipedia.org/wiki/Tomato"
    }
   },
   {

@@ -15,7 +15,7 @@ const bank = JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), 
 function picker() {
   const mem = {};
   const store = { get: (k, f) => (k in mem ? JSON.parse(mem[k]) : f), set: (k, v) => { mem[k] = JSON.stringify(v); } };
-  const make = new Function("bank", "store", "ROUND", `${src.slice(start, end)}\nreturn { dailyTen, fresh, markSeen, allowed };`);
+  const make = new Function("bank", "store", "ROUND", `${src.slice(start, end)}\nreturn { dailyTen, myDailyTen, fresh, markSeen, allowed };`);
   return { ...make(bank, store, 10), store };
 }
 
@@ -78,4 +78,42 @@ test("a mixed round of ten never uses the same subject twice", () => {
     assert.strictEqual(new Set(round.map((q) => q.category)).size, 10);
     round.forEach((q) => markSeen(q.id));
   }
+});
+
+test("your daily ten swaps out questions you've already answered, for new ones from the same subjects", () => {
+  const { dailyTen, myDailyTen, markSeen } = picker();
+  const shared = dailyTen(dayKey(0));
+  shared.slice(0, 4).forEach((q) => markSeen(q.id));
+  const mine = myDailyTen(dayKey(0));
+  assert.strictEqual(mine.length, 10);
+  assert.ok(!mine.some((q) => shared.slice(0, 4).some((s) => s.id === q.id)), "an answered question came back");
+  assert.deepStrictEqual(mine.map((q) => q.category), shared.map((q) => q.category), "the subjects changed");
+  assert.deepStrictEqual(mine.slice(4).map((q) => q.id), shared.slice(4).map((q) => q.id), "an unanswered question was swapped");
+  assert.strictEqual(new Set(mine.map((q) => q.id)).size, 10);
+});
+
+test("players who haven't seen today's questions all get the same ten, and swaps match on every device", () => {
+  const a = picker(), b = picker();
+  assert.deepStrictEqual(a.myDailyTen(dayKey(1)).map((q) => q.id), a.dailyTen(dayKey(1)).map((q) => q.id));
+  const seenOne = a.dailyTen(dayKey(2))[0].id;
+  a.markSeen(seenOne); b.markSeen(seenOne);
+  assert.deepStrictEqual(a.myDailyTen(dayKey(2)).map((q) => q.id), b.myDailyTen(dayKey(2)).map((q) => q.id));
+});
+
+test("your daily ten stays the same if you leave halfway and come back", () => {
+  const { myDailyTen, markSeen } = picker();
+  const first = myDailyTen(dayKey(3));
+  first.slice(0, 5).forEach((q) => markSeen(q.id)); // answered half, then left
+  assert.deepStrictEqual(myDailyTen(dayKey(3)).map((q) => q.id), first.map((q) => q.id));
+});
+
+test("someone playing the daily ten and a quick round every day never meets a question twice in the daily ten", () => {
+  const { myDailyTen, fresh, markSeen } = picker();
+  const seen = new Set();
+  let repeats = 0;
+  for (let d = 0; d < 60; d++) {
+    for (const q of myDailyTen(dayKey(d))) { if (seen.has(q.id)) repeats++; seen.add(q.id); markSeen(q.id); }
+    for (const q of fresh(bank.questions, 10)) { seen.add(q.id); markSeen(q.id); } // and a quick round a day
+  }
+  assert.strictEqual(repeats, 0);
 });

@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.5.0 (2026-12-10)
+
+**No more repeats in today's ten, jokes for every room, and a hello from Mathling.**
+
+- **Today's ten no longer brings back questions you've answered.** It's still the same ten for everyone, but any
+  question you've already answered, in a quick round or an earlier daily ten, is swapped for one you haven't from the
+  same subject. The swap is the same on every device, and the ten stays put if you leave halfway and come back.
+  Adding new questions also used to reshuffle the daily order, which brought back recent daily questions: in a test
+  of the month after v1.4.0, a player who also played one quick round a day had already seen 157 of their 300 daily
+  questions. With the swap, it's none.
+- **Five duplicate questions are gone.** "www", Sherlock Holmes, the tomato, the Mars rover Perseverance and the
+  Russian alphabet were each asked twice in different words. The bank is now 2,360, and every other question keeps
+  its id, so nobody's history is reset.
+
+- **Every joke is now for everyone.** The 125 grown-up jokes and the Grown-up jokes switch in Settings are gone, so
+  Hunchy's jokes suit any room without anyone having to check a setting first. The 75 jokes for everyone stay, with
+  their ids unchanged, so nobody's "already seen" list is reset. Phones that had the switch on clear its old saved
+  setting by themselves.
+- **Try Mathling.** The footer and the README now point to [Mathling](https://shazmoghaddam.github.io/mathling/),
+  free maths practice for Key Stage 2, Years 3 to 6, built by the same maker. Mathling's footer points back to Hunchy.
+- **A cleaner sign-off.** The footer's "Made by Shaz Moghaddam · London" line drops the arrows either side.
+- The README, How to play and CONTRIBUTING no longer mention grown-up jokes, and the joke count reads 70+.
+
 ## v1.4.0 (2026-12-02)
 
 **158 new questions about the world's record-breakers, taking the bank to 2,365.** They come from

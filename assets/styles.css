@@ -257,13 +257,14 @@ h2.section { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; margi
 .ft-links { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .ft-links a { color: inherit; font-weight: 800; font-size: 1.05rem; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .ft-count { margin: 0; font-weight: 600; font-size: 0.95rem; }
+.ft-also { margin: 0; font-weight: 600; font-size: 0.95rem; }
+.ft-also a { color: inherit; font-weight: 800; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .ft-rule { height: 1px; background-image: repeating-linear-gradient(to right, currentColor 0, currentColor 6px, transparent 6px, transparent 12px); opacity: 0.55; }
 .ft-sign { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
 .ft-copy { margin: 0; font-family: var(--mono); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
-.ft-copy .ft-text { margin: 0 0.55em; }
 .ft-copy a, .ft-code { color: inherit; }
 .ft-code { font-family: var(--mono); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
-@media (max-width: 400px) { .ft-copy { letter-spacing: 0.06em; font-size: 0.66rem; } .ft-copy .ft-text { margin: 0 0.4em; } }
+@media (max-width: 400px) { .ft-copy { letter-spacing: 0.06em; font-size: 0.66rem; } }
 
 /* Playing */
 .bar { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
@@ -392,7 +393,6 @@ h2.section { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; margi
 .joke h2 { display: flex; align-items: center; gap: 8px; font-weight: 750; font-size: 1rem; color: var(--soft); margin: 0 0 8px; }
 .joke h2 .icon { width: 21px; height: 21px; color: #C8F542; }
 [data-theme="light"] .joke h2 .icon { color: var(--accent); }
-.joke .tag { margin-left: auto; font-size: 0.78rem; font-weight: 800; padding: 3px 10px; border-radius: 99px; background: #FF6EC7; color: #14122B; }
 .joke .setup { font-weight: 750; font-size: 1.3rem; line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 14px; }
 .joke .punch { width: 100%; justify-content: center; }
 .joke .punchline { font-weight: 800; font-size: 1.3rem; line-height: 1.25; margin: 0 0 12px; padding: 12px 14px; border-radius: 16px; border: 1px dashed var(--line-strong); background: var(--card-2); }
