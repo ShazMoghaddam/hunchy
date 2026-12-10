@@ -146,3 +146,20 @@ Disputed rankings were handled with care. The oldest cities are left out altoget
 oldest tree is only asked about as "scientists still argue". Tugela Falls is "usually ranked" second, and the
 Yarlung Tsangpo "usually named" the deepest canyon.
 
+
+## Duplicates removed (v1.5.0)
+
+A search for questions with the same answer and closely matching wording, across different files, found five asked
+twice in different words. One of each pair was retired, keeping the one in the subject that suits it best:
+
+| Retired | Kept | Question |
+|---|---|---|
+| inventions-022 | words-060 | What "www" stands for |
+| people2-014 | art-030 | Who created Sherlock Holmes |
+| food4-012 | science-021 | Whether a tomato is a fruit |
+| inventions-035 | space2-011 | The NASA rover on Mars since 2021 (Perseverance) |
+| art-024 | words-003 | The alphabet used to write Russian (Cyrillic) |
+
+Retired questions stay in their files as `retired(...)` lines, so every other question keeps its id. Browsers
+remember answered questions by id, so renumbering would make old questions look new. A test makes sure the retired
+ids never come back.

@@ -5,6 +5,7 @@
 
   const SITE = "https://shazmoghaddam.github.io/hunchy/";
   const REPO = "https://github.com/ShazMoghaddam/hunchy";
+  const MATHLING = "https://shazmoghaddam.github.io/mathling/"; // the sibling app, mentioned in the footer
   const ROUND = 10;
   const LIVES = 3;
   const KIND = { "choice": "Pick one", "yes-no": "Yes or no", "higher-lower": "Higher or lower" };
@@ -15,7 +16,6 @@
   let game = null;          // the round being played
   let audience = "everyone"; // "everyone" or "easier"
   let jokes = [];           // loaded from data/jokes.json; the game still works if they don't load
-  let grownUps = false;     // grown-up jokes are off unless someone switches them on
   let shownJoke = null;     // the joke on screen, for sharing
   let sound = true;         // little sounds and a buzz on phones; one switch turns both off
   let theme = "dark";       // "dark" (the default) or "light"
@@ -101,6 +101,31 @@
     dailyRun = dailyRun || buildDailyRun();
     const day = Math.round((Date.parse(key + "T12:00:00Z") - Date.parse("2026-01-01T12:00:00Z")) / 864e5);
     return dailyRun[((day % dailyRun.length) + dailyRun.length) % dailyRun.length];
+  }
+
+  // Your daily ten: today's shared ten, with any question you've already answered on this browser swapped for one you
+  // haven't, from the same subject. Two people who haven't seen the same questions get the identical ten; a swap only
+  // happens where one of them has. The swap is worked out from the date and the question, not at random, and the
+  // ten is saved the first time it's dealt, so it stays the same if you leave halfway and come back.
+  function myDailyTen(key) {
+    const kept = store.get("daily-ten", null);
+    const byId = new Map(bank.questions.map((q) => [q.id, q]));
+    if (kept && kept.key === key && kept.ids.length === ROUND && kept.ids.every((id) => byId.has(id))) return kept.ids.map((id) => byId.get(id));
+    const seen = new Set(store.get("seen", []));
+    const base = dailyTen(key);
+    const taken = new Set(base.map((q) => q.id));
+    const ten = base.map((q) => {
+      if (!seen.has(q.id)) return q;
+      const options = shuffle(bank.questions.filter((x) => x.category === q.category && !seen.has(x.id) && !taken.has(x.id))
+        .sort((a, b) => (a.id < b.id ? -1 : 1)), seeded(`${key}:${q.id}`));
+      // Closest match first, so the day keeps its mix of quick kinds, classics and modern questions.
+      const swap = options.find((x) => x.type === q.type && x.era === q.era) || options.find((x) => x.type === q.type) || options[0];
+      if (!swap) return q; // every question in this subject has been answered, so the shared one stays
+      taken.add(swap.id);
+      return swap;
+    });
+    store.set("daily-ten", { key, ids: ten.map((q) => q.id) });
+    return ten;
   }
 
   // Questions for a quick round, Hunch-off or Three lives.
@@ -287,10 +312,6 @@
             </div>
           </div>
           <div class="setting">
-            <span class="what" id="gu-label"><strong>Grown-up jokes</strong><small>${grownUps ? "On. Cheekier jokes are in the mix." : "Off. Every joke is fine for everyone."}</small></span>
-            <button class="switch" role="switch" aria-checked="${grownUps}" aria-labelledby="gu-label" data-grownups><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span></button>
-          </div>
-          <div class="setting">
             <span class="what" id="snd-label"><strong>Sound and buzz</strong><small>A little sound for each answer, and a buzz on phones that can.</small></span>
             <button class="switch" role="switch" aria-checked="${sound}" aria-labelledby="snd-label" data-sound><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span></button>
           </div>
@@ -318,9 +339,10 @@
           <li><a href="#" data-go="stats"${tab}>Your stats</a></li>
         </ul>
         <p class="ft-count">${roundedCount()} questions in ${Object.keys(bank.categories).length} subjects, each with a source you can check. Works offline once it's loaded.</p>
+        <p class="ft-also">Enjoying Hunchy? Try <a href="${MATHLING}"${tab}>Mathling</a>, free maths practice for Key Stage 2, Years 3 to 6.</p>
         <div class="ft-rule" aria-hidden="true"></div>
         <div class="ft-sign">
-          <p class="ft-copy"><span aria-hidden="true">&lt;&lt;&lt;</span><span class="ft-text">Made by <a href="https://shazmoghaddam.github.io/"${tab}>Shaz Moghaddam</a> · London</span><span aria-hidden="true">&gt;&gt;&gt;</span></p>
+          <p class="ft-copy">Made by <a href="https://shazmoghaddam.github.io/"${tab}>Shaz Moghaddam</a> · London</p>
           <a class="ft-code" href="${REPO}"${tab}>Code on GitHub</a>
         </div>`;
     };
@@ -381,7 +403,7 @@
           </div>
           <h2>Ways to play</h2>
           <ul>
-            <li><strong>Today's ten</strong> is the same for everyone each day. Play it every day to build a streak.</li>
+            <li><strong>Today's ten</strong> is the same for everyone each day, except that any question you've already answered is swapped for a new one. Play it every day to build a streak.</li>
             <li><strong>Quick round</strong> gives you ten questions from the subjects you choose.</li>
             <li><strong>Three lives</strong> keeps going until you get three wrong.</li>
             <li><strong>Hunch-off</strong> lets 2 to 6 people take turns on one phone or tablet. The highest score wins.</li>
@@ -390,7 +412,7 @@
           <h2>Play anywhere</h2>
           <p>Once Hunchy has loaded, it works without an internet connection. On a phone, use your browser's <em>Add to Home Screen</em> to keep it with your apps.</p>
           <h2>Jokes</h2>
-          <p>Every game ends with a joke, and Hunch-off has a joke break after each round of turns. Tap for the punchline, then share it if it made you laugh. Grown-up jokes are a bit cheekier, and only turn up if you switch them on in Settings.</p>
+          <p>Every game ends with a joke, and Hunch-off has a joke break after each round of turns. Tap for the punchline, then share it if it made you laugh.</p>
           <p>On a keyboard, press 1 to 4 to answer and Enter for the next question.</p>
           <h2>Can I trust the answers?</h2>
           <p>Every question has a source, shown after you answer. Maths answers are worked out by the game's own code. Country and science facts come from two separate datasets and are only used where both agree. Everything else was checked against a published source, and anything that can change, like a sports record, says when it was last checked.</p>
@@ -727,7 +749,7 @@
 
   // A joke nobody on this browser has seen yet, at random. Once every joke has been shown, the pile is reshuffled.
   function drawJoke() {
-    const pool = jokes.filter((j) => grownUps || !j.grownUp);
+    const pool = jokes;
     if (!pool.length) return null;
     let seen = store.get("jokes-seen", []);
     let unseen = pool.filter((j) => !seen.includes(j.id));
@@ -748,7 +770,7 @@
     if (!joke) return "";
     return `
       <section class="card joke" aria-labelledby="joke-title">
-        <h2 id="joke-title">${icon("smile")}${esc(heading)}${joke.grownUp ? `<span class="tag">Grown-up</span>` : ""}</h2>
+        <h2 id="joke-title">${icon("smile")}${esc(heading)}</h2>
         <p class="setup">${esc(joke.setup)}</p>
         <button class="piece quiet punch" data-punch aria-expanded="false" aria-controls="punchline">Tap for the punchline</button>
         <div id="punchline" hidden>
@@ -793,11 +815,6 @@
     const aud = e.target.closest("[data-audience]");
     const quit = e.target.closest("[data-quit]");
     if (aud) { audience = aud.dataset.audience; store.set("audience", audience); home(); app.querySelector(`[data-audience="${audience}"]`)?.focus({ preventScroll: true }); return; }
-    if (e.target.closest("[data-grownups]")) {
-      grownUps = !grownUps; store.set("grown-ups", grownUps); home();
-      app.querySelector("[data-grownups]")?.focus({ preventScroll: true });
-      return;
-    }
     const punch = e.target.closest("[data-punch]");
     if (punch) return revealPunchline(punch);
     if (e.target.closest("[data-joke-share]") && shownJoke) {
@@ -838,7 +855,7 @@
     const where = go.dataset.go;
     if (where === "home") home();
     else if (where === "howto") howto();
-    else if (where === "daily") start({ mode: "daily", questions: dailyTen(todayKey()) });
+    else if (where === "daily") start({ mode: "daily", questions: myDailyTen(todayKey()) });
     else if (where === "quick-setup") quickSetup();
     else if (where === "quick") quickSetup(go.dataset.pick);
     else if (where === "lives") startLives();
@@ -868,7 +885,8 @@
   async function boot() {
     // "younger" was the old name for easier questions, so anyone who chose it keeps their setting.
     audience = ["easier", "younger"].includes(store.get("audience", "everyone")) ? "easier" : "everyone";
-    grownUps = store.get("grown-ups", false) === true;
+    // The Grown-up jokes switch was removed in v1.5.0, so its old saved setting is cleared rather than left behind.
+    try { localStorage.removeItem("hunchy:grown-ups"); } catch { /* storage blocked: nothing was saved anyway */ }
     sound = store.get("sound", true) !== false;
     theme = store.get("theme", "dark") === "light" ? "light" : "dark";
     applyTheme();
