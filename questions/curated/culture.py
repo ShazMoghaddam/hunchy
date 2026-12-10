@@ -73,9 +73,7 @@ art.choice("What do you call a painting of a bowl of fruit, flowers or other obj
 art.choice("Which language has the most native speakers in the world?", "Mandarin Chinese", ["English", "Spanish", "Hindi"],
            "Mandarin has more native speakers than any other language. English has the most speakers when you count those who learned it.",
            wiki("List of languages by number of native speakers"), era="modern", difficulty=2, as_of="2025")
-art.choice("Which alphabet do Russian, Ukrainian and Bulgarian use?", "Cyrillic", ["Latin", "Greek", "Arabic"],
-           "The Cyrillic alphabet is named after Saint Cyril, a Byzantine monk from the 800s.",
-           wiki("Cyrillic script"), difficulty=3)
+art.retired("Which alphabet do Russian, Ukrainian and Bulgarian use? Retired in v1.5.0: the same question as words-003.")
 art.choice("In which country do thousands of people throw tomatoes at each other in the La Tomatina festival?", "Spain", ["Italy", "Portugal", "Mexico"],
            "La Tomatina takes place in the town of Buñol, near Valencia, on the last Wednesday of August.",
            wiki("La Tomatina"), difficulty=2)
@@ -283,9 +281,7 @@ tech.choice("Which engineer designed the Clifton Suspension Bridge and built the
 tech.choice("What did Johannes Gutenberg invent in Germany in the 1400s?", "A printing press with movable type", ["The telescope", "The mechanical clock", "Paper"],
             "Gutenberg's press made books much cheaper and faster to produce. His Bible was printed around 1455.",
             wiki("Printing press"), difficulty=2)
-tech.choice("What does 'www' stand for in a web address?", "World Wide Web", ["Wide World Website", "Web Within Web", "World Web Window"],
-            "Tim Berners-Lee published the first website in 1991. A copy of it is still online.",
-            wiki("World Wide Web"), era="modern", difficulty=1)
+tech.retired("What does 'www' stand for in a web address? Retired in v1.5.0: the same question as words-060.")
 tech.choice("What does 'USB' stand for?", "Universal Serial Bus", ["United System Board", "Universal Storage Box", "Ultra Speed Bus"],
             "The first USB standard came out in 1996.",
             wiki("USB"), era="modern", difficulty=3)
@@ -322,8 +318,8 @@ tech.choice("Which company's logo is a bitten apple?", "Apple", ["BlackBerry", "
 tech.choice("Which social network's founder, Mark Zuckerberg, started it at university in 2004?", "Facebook", ["Twitter", "Instagram", "Snapchat"],
             "Facebook began at Harvard University. Its parent company is now called Meta.",
             wiki("Facebook"), era="modern", difficulty=1)
-tech.choice("Which NASA rover has been exploring Mars since 2021?", "Perseverance", ["Curiosity", "Sojourner", "Spirit"],
-            "Perseverance landed in February 2021, carrying a small helicopter called Ingenuity.",
-            wiki("Perseverance (rover)"), era="modern", difficulty=3)
+tech.retired("Which NASA rover has been exploring Mars since 2021? Retired in v1.5.0: the same question as space2-011.")
 
-assert (len(art.questions), len(food.questions), len(tech.questions)) == (35, 35, 35), (len(art.questions), len(food.questions), len(tech.questions))
+# Retired questions still count, so this keeps catching a question added or lost by mistake.
+_written = tuple(len(c.questions) + c.retired_count for c in (art, food, tech))
+assert _written == (35, 35, 35), _written

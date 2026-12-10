@@ -29,8 +29,8 @@ def test_the_published_file_matches_the_source():
     assert QUESTIONS == all_generated() + curated()
 
 
-def test_there_are_2365_questions_with_no_problems():
-    assert len(QUESTIONS) == BANK["count"] == 2365
+def test_there_are_2360_questions_with_no_problems():
+    assert len(QUESTIONS) == BANK["count"] == 2360
     assert check(QUESTIONS) == []
 
 
@@ -152,20 +152,21 @@ JOKES = json.loads((ROOT / "data" / "jokes.json").read_text(encoding="utf-8"))["
 
 
 def test_the_jokes_file_matches_the_source():
-    expected = [*build_jokes.EVERYONE, *build_jokes.GROWN_UPS]
+    expected = list(build_jokes.EVERYONE)
     assert [(j["setup"], j["punchline"]) for j in JOKES] == expected
 
 
-def test_there_are_200_jokes_75_for_everyone():
-    assert len(JOKES) == 200
-    assert sum(not j["grownUp"] for j in JOKES) == 75
-    assert len({j["id"] for j in JOKES}) == len({j["setup"] for j in JOKES}) == len({j["punchline"] for j in JOKES}) == 200
+def test_there_are_75_jokes_all_for_everyone():
+    """The grown-up jokes were removed in v1.5.0. Every joke is for everyone, so there's nothing to switch on."""
+    assert len(JOKES) == 75
+    assert all(set(j) == {"id", "setup", "punchline"} for j in JOKES)
+    assert len({j["id"] for j in JOKES}) == len({j["setup"] for j in JOKES}) == len({j["punchline"] for j in JOKES}) == 75
 
 
 def test_existing_jokes_keep_their_ids():
-    """Players' 'already seen' lists are stored by id, so adding jokes must never renumber the old ones."""
-    assert JOKES[0]["setup"] == "Why did the higher-or-lower player bring a ladder?" and JOKES[0]["id"] == "joke-001"
-    assert JOKES[75]["id"] == "joke-076" and JOKES[75]["setup"] == "What was Henry VIII's best dating advice?"
+    """Players' 'already seen' lists are stored by id, so adding or removing jokes must never renumber the others."""
+    assert [j["id"] for j in JOKES] == [f"joke-{i:03d}" for i in range(1, 76)]
+    assert JOKES[0]["setup"] == "Why did the higher-or-lower player bring a ladder?"
 
 
 def test_jokes_are_clean_text():
@@ -271,3 +272,10 @@ def test_the_offline_version_matches_the_changelog():
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     latest = re.search(r"^## (v\d+\.\d+\.\d+)", changelog, re.M)[1]
     assert f'const VERSION = "hunchy-{latest}";' in sw, f"set VERSION in sw.js to hunchy-{latest}"
+
+
+def test_retired_questions_stay_out_and_keep_their_numbers():
+    """Five duplicates were retired in v1.5.0. Their ids must never come back, and nothing else may be renumbered."""
+    ids = {q["id"] for q in QUESTIONS}
+    assert not ids & {"art-024", "food4-012", "inventions-022", "inventions-035", "people2-014"}
+    assert {"art-025", "food4-013", "inventions-023", "people2-015"} <= ids  # the questions just after them kept their ids

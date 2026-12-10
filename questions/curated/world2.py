@@ -263,9 +263,7 @@ ppl.choice("Which explorer gave his name to the Americas?", "Amerigo Vespucci", 
 ppl.choice("Who wrote Romeo and Juliet?", "William Shakespeare", ["Christopher Marlowe", "Charles Dickens", "Geoffrey Chaucer"],
            "The play is set in Verona, Italy.",
            wiki("Romeo and Juliet"), difficulty=1)
-ppl.choice("Which author created the detective Sherlock Holmes?", "Arthur Conan Doyle", ["Agatha Christie", "Charles Dickens", "Robert Louis Stevenson"],
-           "Conan Doyle was a doctor, and based Holmes partly on one of his teachers in Edinburgh.",
-           wiki("Arthur Conan Doyle"), difficulty=2)
+ppl.retired("Which author created the detective Sherlock Holmes? Retired in v1.5.0: the same question as art-030.")
 ppl.choice("Who wrote Pride and Prejudice?", "Jane Austen", ["Charlotte Brontë", "Emily Brontë", "George Eliot"],
            "It came out in 1813. Jane Austen is on the Bank of England £10 note.",
            wiki("Pride and Prejudice"), difficulty=2)
