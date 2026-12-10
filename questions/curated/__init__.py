@@ -25,15 +25,24 @@ class Category:
     key: str
     prefix: str = ""  # a second file for the same subject gives its ids a different prefix, e.g. "sport2"
     questions: list[dict] = field(default_factory=list)
+    retired_count: int = 0  # questions taken out of the game; their numbers stay reserved
+
 
     def _add(self, kind, prompt, options, answer, fact, source, era, difficulty, as_of):
         name, url = source
-        q = {"id": f"{self.prefix or self.key}-{len(self.questions) + 1:03d}", "category": self.key, "type": kind, "prompt": prompt,
+        q = {"id": f"{self.prefix or self.key}-{len(self.questions) + self.retired_count + 1:03d}", "category": self.key, "type": kind, "prompt": prompt,
              "options": options, "answer": answer, "fact": fact, "era": era, "difficulty": difficulty,
              "source": {"name": name, "url": url}}
         if as_of:
             q["asOf"] = as_of
         self.questions.append(q)
+
+    def retired(self, why):
+        """A question taken out of the game, left in place so every later id in the file keeps its number.
+        Browsers remember answered questions by id, so renumbering would make old questions look new and new ones look
+        seen. `why` says what the question was and why it went."""
+        assert why.strip()
+        self.retired_count += 1
 
     def yes_no(self, prompt, truth, fact, source, era="timeless", difficulty=2, as_of=None):
         self._add("yes-no", prompt, ["Yes", "No"], 0 if truth else 1, fact, source, era, difficulty, as_of)

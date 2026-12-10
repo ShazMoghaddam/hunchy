@@ -33,24 +33,25 @@ After each answer you get a short "did you know" fact and a link to where the an
 
 **No repeats.** Hunchy remembers every question you've answered in this browser and won't ask one again until
 you've seen every question in the subjects you're playing. A mixed round moves through different subjects rather
-than doubling up. Today's ten works through the whole bank too, so a question won't come round again for months.
+than doubling up. Today's ten works through the whole bank too, and if one of its questions is one you've
+already answered, you get a new one from the same subject instead. Everyone who hasn't seen a question gets the
+same one, so friends can still compare scores.
 
 **Your stats** shows your best subjects, longest daily streak, best run at three lives and how many perfect tens
 you've scored.
 
-**Settings** on the home screen lets you choose easier questions, switch grown-up jokes and sound on or off, and pick
-the dark or light look.
+**Settings** on the home screen lets you choose easier questions, switch sound on or off, and pick the dark or light
+look.
 
 Every result can be shared in one tap. On a phone that opens the share sheet, so it goes straight to WhatsApp,
 Messages or anywhere else; on a computer it's copied, ready to paste. Shared scores never give away an answer.
 
-## 200 jokes
+## 70+ jokes
 
 Every game ends with a joke, and Hunch-off has a joke break between rounds. You see the setup first, then tap for
 the punchline, and any joke can be shared. They come out at random and don't repeat until you've seen them all.
 
-Most of them are for everyone: puns, groan-worthy wordplay and gentle digs. Switch on **Grown-up jokes** in
-Settings to add 125 cheekier ones: teasing, a little flirty or a little dark, but never crude. They're off unless someone turns them on.
+Every joke is for everyone: puns, groan-worthy wordplay and gentle digs, fine for any room.
 
 ## 2,300+ questions in 18 subjects
 
@@ -157,13 +158,19 @@ assets/styles.css        the design
 sw.js                    keeps a copy of the game for offline play
 manifest.webmanifest     lets phones add Hunchy to the home screen
 data/questions.json      every question, built by questions/build.py
-data/jokes.json          200 jokes, built by jokes/build_jokes.py
+data/jokes.json          70+ jokes, built by jokes/build_jokes.py
 questions/curated/       hand-written questions, one file per subject
 questions/generated.py   questions worked out from data: maths, countries, elements, planets
 questions/datasets/      snapshots of the open datasets those come from
 jokes/build_jokes.py     the jokes, in plain Python lists
 tests/                   checks every question, answer and joke
 ```
+
+## Also by Shaz
+
+**Enjoying Hunchy?** Try [Mathling](https://shazmoghaddam.github.io/mathling/), free maths practice for Key Stage 2,
+Years 3 to 6, built to follow the National Curriculum in England. It has 210+ skills, explains every mistake and
+keeps progress on the device. The code is on [GitHub](https://github.com/ShazMoghaddam/mathling).
 
 ## Licence
 

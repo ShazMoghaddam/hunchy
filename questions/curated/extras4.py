@@ -307,9 +307,7 @@ food.choice("What kind of fruit is a Granny Smith?", "An apple", ["A pear", "A p
 food.true_false("Bananas are very slightly radioactive.", True,
                 "They contain potassium, and a tiny part of all potassium is radioactive. You'd need to eat millions at once to be harmed.",
                 wiki("Banana equivalent dose"), difficulty=2)
-food.yes_no("Is a tomato a fruit?", True,
-            "To a botanist, yes, because it grows from a flower and holds seeds. Cooks treat it as a vegetable.",
-            wiki("Tomato"), difficulty=1)
+food.retired("Is a tomato a fruit? Retired in v1.5.0: the same question as science-021.")
 food.choice("Which country grows the most coffee?", "Brazil", ["Colombia", "Vietnam", "Ethiopia"],
             "Brazil grows around a third of the world's coffee. Vietnam is second.",
             wiki("List of countries by coffee production"), difficulty=2, as_of="2026")
