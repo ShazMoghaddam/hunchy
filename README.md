@@ -12,6 +12,13 @@ plenty are things anyone might know, like which country is bigger or where IKEA 
 
 It runs in any browser on a phone, tablet, laptop or desktop. No app to install, no account, no adverts.
 
+## See it in a minute
+
+A one-minute film about Hunchy and its sibling, [Mathling](https://shazmoghaddam.github.io/mathling/), made in code
+with [Bezel Film](https://github.com/ShazMoghaddam/bezel-film), my open-source toolkit for short films.
+
+https://github.com/user-attachments/assets/656e5bb9-c4fa-431e-a8a0-3764fe7b06d9
+
 ## How it plays
 
 Every question is one of three kinds, and every round mixes all three:
