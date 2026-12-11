@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **A one-minute film in the README** about Hunchy and Mathling, made in code with
+  [Bezel Film](https://github.com/ShazMoghaddam/bezel-film).
+
 ## v1.5.0 (2026-12-10)
 
 **No more repeats in today's ten, jokes for every room, and a hello from Mathling.**
