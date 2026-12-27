@@ -156,6 +156,59 @@ python3 -m pytest
 
 [CONTRIBUTING.md](CONTRIBUTING.md) explains how questions are written and checked.
 
+## How it fits together
+
+Drawn with [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram), my open-source tool for repo diagrams.
+Open **About this diagram** for the same thing in words, with the code behind every arrow.
+
+<!-- bezel-diagram:start -->
+<!-- Written by Bezel Diagram. Change bezel-diagram.yml instead of this part, or your edits will be lost. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-dark.svg">
+  <img src="docs/diagram-light.svg" alt="Diagram of how Hunchy fits together. 11 parts of the repo in 4 groups: Question bank, Jokes, The game and Automatic checks. Outside the repo: Players, Open datasets and Contributors. The main path goes from Open datasets to Dataset snapshots, then Calculated questions, then Question builder, then Question bank file, then Quiz game, then Players.">
+</picture>
+
+<details>
+<summary><strong>About this diagram</strong></summary>
+
+A free browser quiz for get-togethers. Python scripts build the question bank and jokes, and a plain JavaScript game plays them.
+
+**Repo:** [Hunchy](<https://github.com/ShazMoghaddam/hunchy>)<br>
+**Built with:** Python, JavaScript, HTML<br>
+**Made by:** Shaz Moghaddam<br>
+**Last checked by a person:** 27 December 2026
+
+**In words**
+
+11 parts of the repo in 4 groups: Question bank, Jokes, The game and Automatic checks. Outside the repo: Players, Open datasets and Contributors. The main path goes from Open datasets to Dataset snapshots, then Calculated questions, then Question builder, then Question bank file, then Quiz game, then Players.
+
+- **Question bank:** Hand-written questions (code that runs), Calculated questions (code that runs), Dataset snapshots (stored data), Question builder (code that runs), Question bank file (stored data)
+- **Jokes:** Joke builder (code that runs), Joke file (stored data)
+- **The game:** Quiz game (code that runs), Offline copy (code that runs)
+- **Automatic checks:** Checks workflow (automation), Tests (pass or fail check)
+
+**Every arrow, with its proof** (the main path is in bold)
+
+| From | What happens | To | Proof in the code |
+|---|---|---|---|
+| Open datasets | **supplies data** | Dataset snapshots | [<code>questions/datasets/snapshot.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/questions/datasets/snapshot.py)<br><code>with urllib.request.urlopen(RAW + path, timeout=60) as resp:</code> |
+| Dataset snapshots | **feeds data** | Calculated questions | [<code>questions/generated.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/questions/generated.py)<br><code>with open(DATA / name, encoding=&#34;utf-8&#34;) as f:</code> |
+| Calculated questions | **adds questions** | Question builder | [<code>questions/build.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/questions/build.py)<br><code>questions = all&#95;generated() + curated()</code> |
+| Hand-written questions | adds questions | Question builder | [<code>questions/build.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/questions/build.py)<br><code>module = importlib.import&#95;module(f&#34;questions.curated.{name}&#34;)</code> |
+| Question builder | **writes questions** | Question bank file | [<code>questions/build.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/questions/build.py)<br><code>OUT.write&#95;text(json.dumps(data, ensure&#95;ascii=False, indent=1)</code> |
+| Question bank file | **loads questions** | Quiz game | [<code>assets/app.js</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/assets/app.js)<br><code>const res = await fetch(&#34;data/questions.json&#34;, { cache: &#34;no-cache&#34; });</code> |
+| Quiz game | **shows questions** | Players | [<code>assets/app.js</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/assets/app.js)<br><code>app.innerHTML = html;</code> |
+| Quiz game | turns on | Offline copy | [<code>assets/app.js</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/assets/app.js)<br><code>navigator.serviceWorker.register(&#34;sw.js&#34;)</code> |
+| Joke builder | writes jokes | Joke file | [<code>jokes/build&#95;jokes.py</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/jokes/build_jokes.py)<br><code>out.write&#95;text(json.dumps({&#34;jokes&#34;: jokes}, ensure&#95;ascii=False, indent=1)</code> |
+| Joke file | loads jokes | Quiz game | [<code>assets/app.js</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/assets/app.js)<br><code>const loadJokes = fetch(&#34;data/jokes.json&#34;, { cache: &#34;no-cache&#34; })</code> |
+| Checks workflow | rebuilds questions | Question builder | [<code>.github/workflows/checks.yml</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/.github/workflows/checks.yml)<br><code>run: python questions/build.py</code> |
+| Checks workflow | rebuilds jokes | Joke builder | [<code>.github/workflows/checks.yml</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/.github/workflows/checks.yml)<br><code>run: python jokes/build&#95;jokes.py</code> |
+| Checks workflow | runs tests | Tests | [<code>.github/workflows/checks.yml</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/.github/workflows/checks.yml)<br><code>run: pytest -q</code> |
+| Contributors | opens pull requests | Checks workflow | [<code>.github/workflows/checks.yml</code>](https://github.com/ShazMoghaddam/hunchy/blob/HEAD/.github/workflows/checks.yml)<br><code>pull&#95;request:</code> |
+
+</details>
+<!-- bezel-diagram:end -->
+
 ## Project layout
 
 ```
@@ -171,6 +224,7 @@ questions/generated.py   questions worked out from data: maths, countries, eleme
 questions/datasets/      snapshots of the open datasets those come from
 jokes/build_jokes.py     the jokes, in plain Python lists
 tests/                   checks every question, answer and joke
+bezel-diagram.yml        describes the diagram above, which is drawn into docs/
 ```
 
 ## Also by Shaz

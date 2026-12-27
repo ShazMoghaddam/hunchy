@@ -4,6 +4,8 @@
 
 - **A one-minute film in the README** about Hunchy and Mathling, made in code with
   [Bezel Film](https://github.com/ShazMoghaddam/bezel-film).
+- **A diagram of how Hunchy fits together** in the README, with the code behind every arrow, made with
+  [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram). A workflow keeps it up to date.
 
 ## v1.5.0 (2026-12-10)
 

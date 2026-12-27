@@ -1,0 +1,173 @@
+# How Hunchy fits together. The Diagram workflow keeps the pictures in docs/ up to date.
+
+repo:
+  name: Hunchy
+  link: https://github.com/ShazMoghaddam/hunchy
+  about: A free browser quiz for get-togethers. Python scripts build the question bank and jokes, and a plain JavaScript game plays them.
+  built-with: Python, JavaScript, HTML
+  made-by: Shaz Moghaddam
+  last-checked: 2026-12-27
+
+groups:
+  qbank: Question bank
+  jokes: Jokes
+  game: The game
+  checks: Automatic checks
+
+boxes:
+  player:
+    name: Players
+    kind: outside
+  open-data:
+    name: Open datasets
+    kind: outside
+  contributors:
+    name: Contributors
+    kind: outside
+  curated:
+    name: Hand-written questions
+    kind: code
+    group: qbank
+    path: questions/curated/
+  generated:
+    name: Calculated questions
+    kind: code
+    group: qbank
+    path: questions/generated.py
+  snapshots:
+    name: Dataset snapshots
+    kind: data
+    group: qbank
+    path: questions/datasets/
+  build:
+    name: Question builder
+    kind: code
+    group: qbank
+    path: questions/build.py
+  questions-json:
+    name: Question bank file
+    kind: data
+    group: qbank
+    path: data/questions.json
+  jokes-build:
+    name: Joke builder
+    kind: code
+    group: jokes
+    path: jokes/build_jokes.py
+  jokes-json:
+    name: Joke file
+    kind: data
+    group: jokes
+    path: data/jokes.json
+  game:
+    name: Quiz game
+    kind: code
+    group: game
+    path: assets/app.js
+  offline:
+    name: Offline copy
+    kind: code
+    group: game
+    path: sw.js
+  checks-workflow:
+    name: Checks workflow
+    kind: automation
+    group: checks
+    path: .github/workflows/checks.yml
+  tests:
+    name: Tests
+    kind: check
+    group: checks
+    path: tests/test_questions.py
+
+arrows:
+  - from: open-data
+    to: snapshots
+    label: supplies data
+    main: true
+    proof:
+      file: questions/datasets/snapshot.py
+      text: "with urllib.request.urlopen(RAW + path, timeout=60) as resp:"
+  - from: snapshots
+    to: generated
+    label: feeds data
+    main: true
+    proof:
+      file: questions/generated.py
+      text: 'with open(DATA / name, encoding="utf-8") as f:'
+  - from: generated
+    to: build
+    label: adds questions
+    main: true
+    proof:
+      file: questions/build.py
+      text: questions = all_generated() + curated()
+  - from: curated
+    to: build
+    label: adds questions
+    proof:
+      file: questions/build.py
+      text: module = importlib.import_module(f"questions.curated.{name}")
+  - from: build
+    to: questions-json
+    label: writes questions
+    main: true
+    proof:
+      file: questions/build.py
+      text: OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1)
+  - from: questions-json
+    to: game
+    label: loads questions
+    main: true
+    proof:
+      file: assets/app.js
+      text: 'const res = await fetch("data/questions.json", { cache: "no-cache" });'
+  - from: game
+    to: player
+    label: shows questions
+    main: true
+    proof:
+      file: assets/app.js
+      text: app.innerHTML = html;
+  - from: game
+    to: offline
+    label: turns on
+    proof:
+      file: assets/app.js
+      text: navigator.serviceWorker.register("sw.js")
+  - from: jokes-build
+    to: jokes-json
+    label: writes jokes
+    proof:
+      file: jokes/build_jokes.py
+      text: 'out.write_text(json.dumps({"jokes": jokes}, ensure_ascii=False, indent=1)'
+  - from: jokes-json
+    to: game
+    label: loads jokes
+    proof:
+      file: assets/app.js
+      text: 'const loadJokes = fetch("data/jokes.json", { cache: "no-cache" })'
+  - from: checks-workflow
+    to: build
+    label: rebuilds questions
+    proof:
+      file: .github/workflows/checks.yml
+      text: "run: python questions/build.py"
+  - from: checks-workflow
+    to: jokes-build
+    label: rebuilds jokes
+    proof:
+      file: .github/workflows/checks.yml
+      text: "run: python jokes/build_jokes.py"
+  - from: checks-workflow
+    to: tests
+    label: runs tests
+    proof:
+      file: .github/workflows/checks.yml
+      text: "run: pytest -q"
+  - from: contributors
+    to: checks-workflow
+    label: opens pull requests
+    proof:
+      file: .github/workflows/checks.yml
+      text: "pull_request:"
