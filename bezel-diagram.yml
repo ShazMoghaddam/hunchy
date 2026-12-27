@@ -1,12 +1,12 @@
-# First draft by AI (claude-haiku-5-5), checked so far only by a computer.
-# Every quote below is really in the code, but only a person can tell whether each arrow is true.
-# Once you've checked them all, add the date under repo, like this:  last-checked: 2026-12-31
+# How Hunchy fits together. The Diagram workflow keeps the pictures in docs/ up to date.
 
 repo:
   name: Hunchy
   link: https://github.com/ShazMoghaddam/hunchy
   about: A free browser quiz for get-togethers. Python scripts build the question bank and jokes, and a plain JavaScript game plays them.
   built-with: Python, JavaScript, HTML
+  made-by: Shaz Moghaddam
+  last-checked: 2026-12-27
 
 groups:
   qbank: Question bank
@@ -19,7 +19,7 @@ boxes:
     name: Players
     kind: outside
   open-data:
-    name: Open country and planet data
+    name: Open datasets
     kind: outside
   contributors:
     name: Contributors
@@ -64,13 +64,18 @@ boxes:
     kind: code
     group: game
     path: assets/app.js
+  offline:
+    name: Offline copy
+    kind: code
+    group: game
+    path: sw.js
   checks-workflow:
     name: Checks workflow
     kind: automation
     group: checks
     path: .github/workflows/checks.yml
   tests:
-    name: Question tests
+    name: Tests
     kind: check
     group: checks
     path: tests/test_questions.py
@@ -124,6 +129,12 @@ arrows:
     proof:
       file: assets/app.js
       text: app.innerHTML = html;
+  - from: game
+    to: offline
+    label: turns on
+    proof:
+      file: assets/app.js
+      text: navigator.serviceWorker.register("sw.js")
   - from: jokes-build
     to: jokes-json
     label: writes jokes
@@ -142,6 +153,12 @@ arrows:
     proof:
       file: .github/workflows/checks.yml
       text: "run: python questions/build.py"
+  - from: checks-workflow
+    to: jokes-build
+    label: rebuilds jokes
+    proof:
+      file: .github/workflows/checks.yml
+      text: "run: python jokes/build_jokes.py"
   - from: checks-workflow
     to: tests
     label: runs tests
